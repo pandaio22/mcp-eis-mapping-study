@@ -1,0 +1,12 @@
+# LaTeX build artefacts (main.pdf is kept on purpose)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+__pycache__/
+.DS_Store
