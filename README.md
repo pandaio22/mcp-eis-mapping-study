@@ -24,6 +24,7 @@ revision of the LaTeX source, each as a commit.
 | `sources/` | What reference material was supplied (PDFs not committed) |
 | `CHANGELOG.md` | Prompt → commit log: the reconstruction index |
 | `WORKFLOW.md` | How to record future revisions |
+| `scripts/` | Search (`search.py`, `search2.py`), filtering, screening, author lookup, classification and bib/figure generation scripts used by the assistant |
 | `tools/` | `render_session.py` (JSON → Markdown), `sync_from_project.sh` (copy files from the Claude project folder) |
 
 ## Reading the history
@@ -44,5 +45,4 @@ The literature search, screening, classification and first draft were produced
 by Claude (Anthropic) under the author's direction, in a Claude project. Screening
 and classification were done from titles and abstracts and **must be spot-checked
 by the author**; that review, when done, should be its own commit.
-The scripts that queried the APIs and computed the counts ran in the assistant's
-sandbox and were not saved to the project folder; see "Known gaps" in `CHANGELOG.md`.
+The scripts that queried the APIs and computed the counts are in `scripts/`.
