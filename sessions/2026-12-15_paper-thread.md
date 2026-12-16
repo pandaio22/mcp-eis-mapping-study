@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-16T23:40:00Z
+Exported: 2026-12-16T23:46:00Z
 
 ---
 
@@ -192,5 +192,34 @@ I've written a full first draft of the mapping study. It compiles to 7 pages in 
 Files: [main.pdf](/mnt/project-files/sms/paper/main.pdf), [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip), [extraction.csv](/mnt/project-files/sms/extraction.csv), [screening.csv](/mnt/project-files/sms/screening.csv)
 
 Attachments: `main.pdf`, `overleaf_upload.zip`, `extraction.csv`, `screening.csv`
+
+---
+
+### **Rodolfo** · 2026-12-16T23:42:14Z
+
+Okay, lets fix open issues:
+
+* The name of the author is Rodolfo Carapau
+* Only Rodolfo Carapau in the authors list
+* Remove "API gateway" from the keywords
+* the references available in the internet should have a corresponding link and be higlighted with the link
+* drop ACM copyright block
+
+---
+
+### **Claude** · 2026-12-16T23:43:56Z
+
+I've made all five fixes. The paper is still 7 pages.
+
+- **Author:** the only author is now Rodolfo Carapau. I removed the email placeholder; add an email in the `\author` block if you want one shown.
+- **Keywords:** "API gateway" is gone.
+- **Links:** all 93 references now carry a URL (a DOI link, arXiv, CEUR or a publisher page), and they show as clickable blue links. To get that, I turned on acmart's `screen` option, which also colours citations and cross-references.
+- **ACM copyright block:** removed, along with the ACM reference-format box.
+
+I also saved the search and screening scripts to `sms/scripts/`, which closes the gap your history repo had noted. I haven't committed this revision. Per your workflow, ask the repo thread to do that.
+
+[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
+
+Attachments: `main.pdf`, `overleaf_upload.zip`
 
 ---

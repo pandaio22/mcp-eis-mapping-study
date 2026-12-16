@@ -2,7 +2,7 @@
   "export": {
     "source": "Claude project 'SASI', thread 'Shape MCP enterprise integration paper'",
     "thread_id": "cmsg_01SCsueTRfbGAL8uTEpskGck2G2WSLuF4gH6Ntp8PnHqAU",
-    "exported_at": "2026-12-16T23:40:00Z",
+    "exported_at": "2026-12-16T23:46:00Z",
     "note": "Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md."
   },
   "messages": [
@@ -117,7 +117,30 @@
       "author": "Claude",
       "role": "assistant",
       "body": "I've written a full first draft of the mapping study. It compiles to 7 pages in acmart sigconf, so you have about 3 pages to spare. To use it in Overleaf, upload the zip and replace the template's main.tex with ours.\n\n**What I did**\n- **Search:** arXiv, OpenAlex and Semantic Scholar, covering Nov 2024 to Dec 2026. That returned 1,783 records. I kept the 334 with MCP in the title and screened them down to **82 primary studies**.\n- **Classification:** each study is tagged by integration pattern, EIS component, concern and research type (Wieringa), following the method of Neumann et al.\n\n**Main findings**\n- Seven patterns came out. The two dominant ones are the gateway/proxy hub (41 studies) and the per-system wrapper (40).\n- The papers say much more about enabling infrastructure (policy engines, IAM, registries) than about the systems being exposed. ERP appears in only 1 study and ESB/event buses in 2.\n- Authorisation and identity delegation is the most common concern (32 studies). Only 9 studies evaluate anything in a real setting.\n- In the discussion, gap G4 (disconnected and mission-critical environments) connects to your command-and-control and Navy background. You could expand it with the space you have left.\n\n**What you need to check**\n1. I screened and classified the studies myself from titles and abstracts. Please spot-check a sample in `extraction.csv`. The threats-to-validity section says the author reviewed the classifications, so either do that review or reword the section.\n2. Fill in your surname and email in the author block. I used `nonacm` to drop the ACM copyright box; remove it if your course wants the full ACM front matter.\n3. The primary-study references were generated automatically from OpenAlex. Three author lists were missing (C136, C254, C275) and need fixing by hand.\n\nFiles: [main.pdf](/mnt/project-files/sms/paper/main.pdf), [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip), [extraction.csv](/mnt/project-files/sms/extraction.csv), [screening.csv](/mnt/project-files/sms/screening.csv)",
-      "attachments": ["main.pdf", "overleaf_upload.zip", "extraction.csv", "screening.csv"]
+      "attachments": [
+        "main.pdf",
+        "overleaf_upload.zip",
+        "extraction.csv",
+        "screening.csv"
+      ]
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckRDzsD6khMxKMFpFP6N8D49",
+      "created_at": "2026-12-16T23:42:14Z",
+      "author": "Rodolfo",
+      "role": "user",
+      "body": "Okay, lets fix open issues:\n\n* The name of the author is Rodolfo Carapau\n* Only Rodolfo Carapau in the authors list\n* Remove \"API gateway\" from the keywords\n* the references available in the internet should have a corresponding link and be higlighted with the link\n* drop ACM copyright block"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckGYpPcN45oxq8VFBr8hEVNQ",
+      "created_at": "2026-12-16T23:43:56Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "I've made all five fixes. The paper is still 7 pages.\n\n- **Author:** the only author is now Rodolfo Carapau. I removed the email placeholder; add an email in the `\\author` block if you want one shown.\n- **Keywords:** \"API gateway\" is gone.\n- **Links:** all 93 references now carry a URL (a DOI link, arXiv, CEUR or a publisher page), and they show as clickable blue links. To get that, I turned on acmart's `screen` option, which also colours citations and cross-references.\n- **ACM copyright block:** removed, along with the ACM reference-format box.\n\nI also saved the search and screening scripts to `sms/scripts/`, which closes the gap your history repo had noted. I haven't committed this revision. Per your workflow, ask the repo thread to do that.\n\n[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)",
+      "attachments": [
+        "main.pdf",
+        "overleaf_upload.zip"
+      ]
     }
   ]
 }

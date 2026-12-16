@@ -1,5 +1,8 @@
-\documentclass[sigconf,nonacm]{acmart}
-%% Remove "nonacm" if the course asks for the full ACM front matter (copyright block, ACM reference format).
+\documentclass[sigconf,nonacm,screen]{acmart}
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+%% nonacm + the three lines above remove the ACM copyright block and reference format; "screen" makes links clickable and coloured.
 
 \usepackage{booktabs}
 \usepackage{multirow}
@@ -13,18 +16,17 @@
 
 \title{Exposing Enterprise Information Systems to Agentic Workflows over the Model Context Protocol: A Systematic Mapping Study}
 
-\author{Rodolfo [Surname]}
+\author{Rodolfo Carapau}
 \affiliation{%
   \institution{Doctoral Program in Computer Science, Universidade de Lisboa}
   \city{Lisbon}
   \country{Portugal}}
-\email{[email]}
 
 \begin{abstract}
 The Model Context Protocol (MCP) has become the de facto interface through which large-language-model (LLM) agents discover and invoke external tools. For organisations, the practical question is no longer whether agents can call an API, but \emph{how} enterprise information systems (EIS) such as ERP, CRM, data platforms and line-of-business services should be exposed to agents without bypassing the identity, governance and integration infrastructure built over the last two decades. This paper reports a systematic mapping study of the literature on MCP-based enterprise integration published between November 2024 and December 2026. From 1,783 records retrieved from arXiv, OpenAlex and Semantic Scholar, 82 primary studies were selected and classified along four facets: integration pattern, EIS component, governance concern and research type. We identify seven recurring integration patterns, dominated by the \emph{gateway/proxy hub} (41 studies) and the \emph{wrapper/adapter} server (40), and observe that the literature concentrates on enabling infrastructure (IAM, policy enforcement, audit, tool registries) rather than on the business systems themselves: ERP appears in a single study and enterprise service buses in two. Authorisation and identity delegation is the most frequent concern (32 studies), while evidence from production settings remains scarce (9 evaluation-research studies). We synthesise the findings into a layered reference view that places the MCP gateway alongside, not instead of, the API-management layer, and we outline a research agenda covering asynchronous and event-driven integration, ERP-grade transactional semantics, and disconnected or mission-critical environments.
 \end{abstract}
 
-\keywords{Model Context Protocol, enterprise information systems, enterprise integration, agentic AI, API gateway, systematic mapping study}
+\keywords{Model Context Protocol, enterprise information systems, enterprise integration, agentic AI, systematic mapping study}
 
 \maketitle
 
