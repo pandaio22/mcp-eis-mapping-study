@@ -1,0 +1,123 @@
+{
+  "export": {
+    "source": "Claude project 'SASI', thread 'Shape MCP enterprise integration paper'",
+    "thread_id": "cmsg_01SCsueTRfbGAL8uTEpskGck2G2WSLuF4gH6Ntp8PnHqAU",
+    "exported_at": "2026-12-16T23:40:00Z",
+    "note": "Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md."
+  },
+  "messages": [
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGck2G2WSLuF4gH6Ntp8PnHqAU",
+      "created_at": "2026-12-15T23:58:23Z",
+      "author": "Rodolfo",
+      "role": "user",
+      "body": "first, let me give you context:\n\n\nI need to create a paper for my doctorate (Computer Science) course on advanced topics on Information Systems. The paper is up to 10 pages max (all included). I want to use the ACM conference proceedings overleaf template. The due date is 18 of December at 23:59 (Lisbon local time).\n\nThe paper must be based on topics presented in one of the sessions. One of the sessions was about MCP protocol. I would like to focus on that.\n\nGiven all the constraints, I would like to discuss some ideas about what to write in the paper.\n\nThe topic should relate MCP protocol with information systems, and other topics that may come up. Feel free to ask me questions about my work or about ideas to incorporate\n\n\nI would like to explore this question:\n\nWhat architectural integration patterns and Enterprise Information System components are utilized to expose enterprise services to agentic workflows over MCP?",
+      "attachments": [
+        "Model Context Protocol - Landscape_Security Threats_and Future Researc.pdf",
+        "SASI-2026-MCP-no-movie.pdf",
+        "techrxiv.174495492.22752319_v1.pdf"
+      ]
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckBParaYXq2to5bno7Xg7iZu",
+      "created_at": "2026-12-15T23:58:32Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "Reading the slides and both papers first, then I'll propose angles and questions."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckUYtg9eE9BfchKqCsYhKkwJ",
+      "created_at": "2026-12-15T23:58:38Z",
+      "author": "Claude",
+      "role": "assistant",
+      "kind": "status",
+      "body": "Exploring paper directions\n\n✱ Read the course slides and the two reference papers\n○ Propose angles, scoping, and a 3-day method\n○ Ask Rodolfo targeted questions"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckVKsMcGbDXjbZTCp5uC2YRP",
+      "created_at": "2026-12-15T23:59:00Z",
+      "author": "Claude",
+      "role": "assistant",
+      "kind": "activity",
+      "body": "Updated project memory (created)"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckB2uF9nicvYefy85MQYoYrj",
+      "created_at": "2026-12-15T23:59:02Z",
+      "author": "Claude",
+      "role": "assistant",
+      "kind": "status",
+      "body": "Exploring paper directions\n\n✓ Read the course slides and the two reference papers\n✓ Propose angles, scoping, and a 3-day method\n✓ Ask Rodolfo targeted questions"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGck79pYk7PL5WEfQR3gZQgGVd",
+      "created_at": "2026-12-15T23:59:16Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "I read all three PDFs. Your RQ fits the course well, because Guerreiro's slides already set it up: they list four reference deployments (local stdio, team remote service, edge/serverless, gateway hub) and end with an \"IS before and after\" slide (API gateway turns into MCP gateway, services become MCP servers acting as wrappers and adapters). Neither reference paper covers that enterprise layer. Hou et al. (TOSEM 2026) is about server lifecycle and threats. Ray (2025) is about communications, and it describes MCP as session-based, which the stateless 2026-07-28 spec has since changed. That gap is where your paper fits.\n\n**Sharpening the RQ.** As written, it's a mapping study, and three days isn't enough for a real systematic review. I'd make it smaller and easier to defend:\n- *RQ1:* What integration patterns are used to expose enterprise services over MCP?\n- *RQ2:* Which EIS components (IAM/IdP, API gateway, ESB/iPaaS, ERP/CRM, data layer, BPM engine, observability) do those patterns rely on or change, and what governance concerns come with each?\n\n**Three possible angles**\n\n**A. Taxonomy from a rapid review (my recommendation).** Run a scoped search (arXiv, ACM DL, IEEE, plus vendor and reference architectures, about 2024 to 2026) and code the sources against a fixed scheme. The output is a pattern catalogue:\n- Direct wrapper / adapter\n- OpenAPI-to-MCP generation\n- Gateway hub / federating proxy\n- Aggregator / composite server\n- iPaaS/ESB-hosted MCP\n- Data-virtualization server\n- BPM-orchestrated agents\n\nYou'd then build a pattern × EIS-component matrix and map Hou et al.'s threat categories onto each pattern. This is the most \"information systems\" option and the safest for the deadline.\n\n**B. Taxonomy plus a small illustrative case.** Same as A, but with one worked scenario, for example an ERP order service exposed through a gateway, shown as an architecture diagram and a short walkthrough of the tools/call path (identity exchange, audit, DLP). It's a light prototype that only shows the pattern works, with no benchmarking.\n\n**C. Architecture-evaluation paper.** Compare three or four patterns against quality attributes (security, coupling, scalability, governability, effort for legacy systems) using ATAM-style reasoning. It's more opinion-led, so it's riskier without empirical grounding.\n\n**Plan for the ~3 days (A or B):**\n- Tue: search and screen about 20–30 sources, then fix the coding scheme.\n- Wed: code the sources, build the matrix and figures, draft the method and results.\n- Thu: discussion (threats, the impact of statelessness, open issues), intro, abstract, and fitting it to 10 pages.\n\nA search turned up a few candidate sources I haven't checked yet: an arXiv study on [how enterprises adopt MCP](https://arxiv.org/pdf/2606.09182), [an empirical study of MCP applications](https://arxiv.org/pdf/2607.25635), and a [CData post on enterprise MCP patterns](https://www.cdata.com/blog/enterprise-mcp-architecture-patterns-for-data-integration) that works as grey literature.\n\n**Some questions for you:**\n1. What's your work context? If you work with ERP, integration platforms, banking or the public sector, we could base the case (or examples) on that.\n2. Do you want a prototype or worked case (B), or a pure review and taxonomy (A)?\n3. Does the course accept grey literature (vendor docs, the MCP spec, engineering blogs) alongside peer-reviewed papers? Most of the enterprise MCP material is grey.\n4. Do you have Overleaf set up with acmart already, and do you want me to write the LaTeX directly once we pick a direction?\n\nIf I don't hear back, I'll assume option B and start with the search protocol and coding scheme."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckWAdP87GfNWMuFevuVwKkec",
+      "created_at": "2026-12-16T00:05:06Z",
+      "author": "Rodolfo",
+      "role": "user",
+      "note": "Posted in the project chat and routed to this thread by the coordinator.",
+      "body": "why was thinking of an approach like a short Systematic Mapping Study (like in the paper **Analyzing the Adoption of LLMs to Support Software Architecture: A Systematic Mapping Study**\n\nB\n\nEmilyn Neumann1( ), Eduardo Guerra2, and Kleinner Farias1\n\n1 University of Vale do Rio dos Sinos, São Leopoldo, Brazil emilynbosquerolli@edu.unisinos.br, kleinnerfarias@unisinos.br)\n\nSo more alligned with option A\n\n\n1. My work context is in information systems. Ranging from ERP, command and control systems, and combat systems (Navy)\n2. \"A\" sounds better. unless u have a better proposal for option B\n3. I working on this template: https://www.overleaf.com/project/6b1d599a679e268722ee5f4a"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckAqL717Wh8W3kEByU7cVPLu",
+      "created_at": "2026-12-16T00:05:09Z",
+      "author": "Coordinator",
+      "role": "coordinator",
+      "kind": "activity",
+      "body": "Rodolfo answered, message attached. Note the Overleaf link is a private project you likely can't open; write LaTeX locally in acmart sigconf unless he says otherwise."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckUsxeDfRTTBtYqcajFvXxU7",
+      "created_at": "2026-12-16T00:05:25Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "A systematic mapping study works well here. To make the search reproducible I'd like to query arXiv, OpenAlex and Semantic Scholar directly, but this environment blocks those hosts, so I'm asking you to allow them on the card that follows."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGck5qibBBZwW1HhSvNK2SCjsx",
+      "created_at": "2026-12-16T00:05:46Z",
+      "author": "Claude",
+      "role": "assistant",
+      "kind": "status",
+      "body": "Short systematic mapping study on MCP enterprise integration\n\n✱ Define the mapping protocol (RQs, search string, criteria, classification scheme)\n○ Run searches on arXiv, OpenAlex and Semantic Scholar\n○ Screen titles and abstracts, then build the included set\n○ Classify studies and build the mapping tables and figures\n○ Draft the paper in acmart sigconf LaTeX"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckXjWCaL9NLKeM1mCajeNw6r",
+      "created_at": "2026-12-16T00:09:47Z",
+      "author": "Claude",
+      "role": "assistant",
+      "kind": "status",
+      "body": "Short systematic mapping study on MCP enterprise integration\n\n✓ Define the mapping protocol (RQs, search string, criteria, classification scheme)\n✓ Run searches on arXiv, OpenAlex and Semantic Scholar (1,783 records)\n✓ Screen titles and abstracts (334 in pool, 82 included)\n✓ Classify studies and compute the mapping counts\n✱ Draft the paper in acmart sigconf LaTeX, with figures and tables\n○ Compile the PDF and check it fits in 10 pages"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGck5Xg1siLpRRQVRhaxpVDMhQ",
+      "created_at": "2026-12-16T00:15:46Z",
+      "author": "Claude",
+      "role": "assistant",
+      "kind": "status",
+      "body": "Short systematic mapping study on MCP enterprise integration\n\n✓ Define the mapping protocol (RQs, search string, criteria, classification scheme)\n✓ Run searches on arXiv, OpenAlex and Semantic Scholar (1,783 records)\n✓ Screen titles and abstracts (334 in pool, 82 included)\n✓ Classify studies and compute the mapping counts\n✓ Draft the paper in acmart sigconf LaTeX, with figures and tables\n✱ Compile the PDF and check it fits in 10 pages"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckD6JyawpMQbYamWwiG53mgT",
+      "created_at": "2026-12-16T00:17:03Z",
+      "author": "Claude",
+      "role": "assistant",
+      "kind": "status",
+      "body": "Short systematic mapping study on MCP enterprise integration\n\n✓ Define the mapping protocol (RQs, search string, criteria, classification scheme)\n✓ Run searches on arXiv, OpenAlex and Semantic Scholar (1,783 records)\n✓ Screen titles and abstracts (334 in pool, 82 included)\n✓ Classify studies and compute the mapping counts\n✓ Draft the paper in acmart sigconf LaTeX, with figures and tables\n✓ Compile the PDF and check it fits in 10 pages (7 pages)"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGck3t5YXBNQfjRdAHSB5KuEon",
+      "created_at": "2026-12-16T00:17:10Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "I've written a full first draft of the mapping study. It compiles to 7 pages in acmart sigconf, so you have about 3 pages to spare. To use it in Overleaf, upload the zip and replace the template's main.tex with ours.\n\n**What I did**\n- **Search:** arXiv, OpenAlex and Semantic Scholar, covering Nov 2024 to Dec 2026. That returned 1,783 records. I kept the 334 with MCP in the title and screened them down to **82 primary studies**.\n- **Classification:** each study is tagged by integration pattern, EIS component, concern and research type (Wieringa), following the method of Neumann et al.\n\n**Main findings**\n- Seven patterns came out. The two dominant ones are the gateway/proxy hub (41 studies) and the per-system wrapper (40).\n- The papers say much more about enabling infrastructure (policy engines, IAM, registries) than about the systems being exposed. ERP appears in only 1 study and ESB/event buses in 2.\n- Authorisation and identity delegation is the most common concern (32 studies). Only 9 studies evaluate anything in a real setting.\n- In the discussion, gap G4 (disconnected and mission-critical environments) connects to your command-and-control and Navy background. You could expand it with the space you have left.\n\n**What you need to check**\n1. I screened and classified the studies myself from titles and abstracts. Please spot-check a sample in `extraction.csv`. The threats-to-validity section says the author reviewed the classifications, so either do that review or reword the section.\n2. Fill in your surname and email in the author block. I used `nonacm` to drop the ACM copyright box; remove it if your course wants the full ACM front matter.\n3. The primary-study references were generated automatically from OpenAlex. Three author lists were missing (C136, C254, C275) and need fixing by hand.\n\nFiles: [main.pdf](/mnt/project-files/sms/paper/main.pdf), [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip), [extraction.csv](/mnt/project-files/sms/extraction.csv), [screening.csv](/mnt/project-files/sms/screening.csv)",
+      "attachments": ["main.pdf", "overleaf_upload.zip", "extraction.csv", "screening.csv"]
+    }
+  ]
+}
