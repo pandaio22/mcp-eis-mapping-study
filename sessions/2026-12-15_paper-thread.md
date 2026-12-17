@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T01:10:27Z
+Exported: 2026-12-17T01:14:24Z
 
 ---
 
@@ -557,5 +557,31 @@ add a threat to validity: more repositories could be included in the search such
 ### **Claude** · 2026-12-17T01:10:27Z
 
 I added the threat under *Selection* in Threats to Validity, and the paper still builds at 8 pages. The new text says the search used three open bibliographic APIs and did not query the ACM Digital Library, IEEE Xplore, SpringerLink, ScienceDirect or Google Scholar directly. It also notes that OpenAlex indexes most of what those sources hold, but their own search engines could return studies our queries missed, and that searching them would make the search stronger. The zip is updated too.
+
+---
+
+### **Rodolfo** · 2026-12-17T01:13:44Z
+
+Remove the "Acknowledgments" section and add a "Provenance and AI use"
+
+This section should answer how AI was used, which model, describe how the process is being document (through the github repo - add the link), describe positive aspects of the usage of AI, and improving aspects (based on my review comments and changes solicited)
+
+---
+
+> _activity_ · **Coordinator** · 2026-12-17T01:13:48Z
+>
+> For the Provenance section: the history repo is https://github.com/pandaio22/mcp-eis-mapping-study (currently private). It holds replayed commits per revision, Rodolfo's prompts verbatim in prompts/, exported conversations in sessions/, the search/screening scripts in scripts/, and a CHANGELOG mapping prompts to commits. The repo is maintained by a separate thread. The model behind this work is Claude Opus 5.5.
+
+### **Claude** · 2026-12-17T01:14:24Z
+
+Acknowledgments is gone, and an unnumbered "Provenance and AI Use" section now sits before the references. The paper is still 8 pages.
+
+It has four parts:
+- **How AI was used:** you set the topic, the RQs, the reference frameworks (Guerreiro and Bass) and the structure. Claude Opus 5.5, used through Claude Code, wrote and ran the search and classification scripts, proposed the screening and coding from abstracts, made the tables and figures, and drafted the LaTeX. You reviewed every revision.
+- **Documentation:** a link to github.com/pandaio22/mcp-eis-mapping-study, which holds your verbatim prompts, the scripts, the exported sessions and a change log mapping each prompt to its commit.
+- **Positive aspects:** it made a three-database search and 82 classifications feasible within a course timeline, every step can be re-run from scripts, and structural changes carried through consistently.
+- **Aspects to improve:** these come from your review comments. Categories at first had no traceable source (the business/infrastructure split), so the RQs had to be re-anchored to Guerreiro and Bass. You also had to correct things repeatedly: acronyms, reference links, the author block and copyright notice, and the missing EC2 in the flow figure. Finally, the classification uses abstracts and a single reviewer.
+
+One thing to fix before you submit: the repository is private, so reviewers can't open the link. Make it public or mention that access is on request.
 
 ---
