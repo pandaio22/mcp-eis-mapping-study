@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T00:49:04Z
+Exported: 2026-12-17T00:58:58Z
 
 ---
 
@@ -413,6 +413,73 @@ What I removed:
 - **Conclusion:** "evaluation research beyond prototypes" now reads "empirical evaluation in real organisational settings".
 
 I also corrected the contributions list in the introduction. It now mentions the reference-pattern classification and the quality-attribute/tactic mapping, and no longer refers to the old "seven patterns" catalogue. Separately, I fixed a missing apostrophe ("book's tactics").
+
+[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
+
+---
+
+### **Rodolfo** · 2026-12-17T00:53:02Z
+
+In terms of the RQ2, the definition of EIS components, and the definition of "business systems" and "enabling infrastructure" is not clear for me. What is the reference that was used to define these two concepts?
+
+---
+
+### **Claude** · 2026-12-17T00:53:12Z
+
+No published reference defines that split. I made up "business systems" versus "enabling infrastructure" myself while coding the studies. The Background cites Hohpe & Woolf for the integration-middleware part, but the two-way division isn't taken from any source. That's a weak spot an examiner could pick on, so I'd suggest putting RQ2 on a citable framework. There are two good options:
+
+1. **The layers on Guerreiro's slides.** The "Example" slide lists these layers: messaging, microservice, serverless, data management, API gateway, and business process management. The "before and after" slide sets apps, the API gateway, and services/databases against each other. Using these would match how RQ1 now follows his deployment patterns.
+2. **TOGAF architecture domains (The Open Group).** These are business, data, application and technology. Business systems would map to application and data architecture, and enabling infrastructure to technology architecture. This is the most widely recognised EIS framework.
+
+The study counts barely change with either option. Only the category names, the groupings and one citation move.
+
+---
+
+> _activity_ · **Claude** · 2026-12-17T00:53:14Z
+>
+> Decision card: Which reference should define the EIS component categories in RQ2?
+> - Guerreiro's slide layers (recommended): RQ2 categories become the course's technology-stack layers (messaging, microservice, serverless, data management, API gateway, BPM), cited to the lecture.
+> - TOGAF architecture domains: RQ2 categories regroup under TOGAF's data, application and technology domains, cited to The Open Group TOGAF Standard.
+> - Keep as is, explain it: Keep the current split and state openly in the method that it is the authors' own grouping.
+
+> _activity_ · **Rodolfo** · 2026-12-17T00:56:51Z
+>
+> Chose: Guerreiro's slide layers
+
+### **Claude** · 2026-12-17T00:56:56Z
+
+I'll regroup RQ2 under the layers on Guerreiro's slides and cite the lecture. I'm checking the exact layer names on the slide first.
+
+---
+
+### **Claude** · 2026-12-17T00:58:58Z
+
+RQ2 now uses the categories from Guerreiro's lecture, so every category in the paper traces back to the course slides. The paper is still 9 pages.
+
+**New categories**
+- **Six technology-stack layers** (slides 69–74). Counts are studies involving each layer:
+  - Messaging: 2
+  - Microservice: 43
+  - Serverless: 4
+  - Data management: 21
+  - API gateways: 44
+  - BPM: 4
+- **Four cross-cutting areas of architectural change** (slide 39):
+  - API management and governance: 34
+  - Identity and access: 25
+  - Operations and lifecycle: 19
+  - Networking: 0
+
+**What changed in the paper**
+- **Background:** the EIS subsection now defines the categories from the lecture. Systems of record (ERP, CRM, HR, finance) and OT/clinical systems are placed in the microservice layer.
+- **RQ wording and method:** the RQ2 wording, facets F3/F4, the abstract and the conclusion all follow the new terms.
+- **RQ2 table:** rebuilt with the new categories.
+- **Figure 2:** now crosses RQ1's reference patterns against these layers, so both RQs use the same course framework.
+- **RQ2 discussion:** the gateway and microservice layers dominate. Messaging and BPM are nearly empty, and no study treats networking.
+
+I listed Networking in the table with 0 studies rather than dropping it, because the empty category is itself a finding.
+
+While doing this, I found that the RQ1 table rebuild had dropped the expansions for SQL, FHIR, SDC, OPC UA, AAS and CRUD. I've restored them and defined IAM, DLP and BI at their first use.
 
 [main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
 
