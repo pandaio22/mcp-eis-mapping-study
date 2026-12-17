@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T00:38:48Z
+Exported: 2026-12-17T00:49:04Z
 
 ---
 
@@ -383,6 +383,36 @@ The table's second block lists the six other patterns the studies use, led by wr
 **RQ4:** research type, using Wieringa's categories.
 
 To keep within the page limit, the tables use a slightly smaller font, and the RQ4 table is one column wide, showing 3 representative studies instead of 5. Representative studies are chosen with the strongest evidence first: evaluation research, then experience papers, then validation research.
+
+[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
+
+---
+
+### **Rodolfo** · 2026-12-17T00:48:22Z
+
+lets remove Research Question 4 and all related text
+
+---
+
+### **Claude** · 2026-12-17T00:48:26Z
+
+I'm searching the paper for every RQ4 and research-type mention so I can remove them.
+
+---
+
+### **Claude** · 2026-12-17T00:49:04Z
+
+RQ4 is gone, along with all the text that depended on it. The paper is still 9 pages.
+
+What I removed:
+- **Introduction:** the RQ4 item. It now reads "three research questions".
+- **Method:** the research-type facet (F6). The scheme now has five facets, F1–F5, and the Wieringa reference has dropped out of the bibliography.
+- **Results:** Section 4.4 and its table, including the year and venue breakdown and the count of 9 evaluation-research studies.
+- **Abstract:** "research type" and the sentence about scarce production evidence. It now names three facets.
+- **Discussion:** gap G5 (evidence maturity).
+- **Conclusion:** "evaluation research beyond prototypes" now reads "empirical evaluation in real organisational settings".
+
+I also corrected the contributions list in the introduction. It now mentions the reference-pattern classification and the quality-attribute/tactic mapping, and no longer refers to the old "seven patterns" catalogue. Separately, I fixed a missing apostrophe ("book's tactics").
 
 [main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
 

@@ -2,7 +2,7 @@
   "export": {
     "source": "Claude project 'SASI', thread 'Shape MCP enterprise integration paper'",
     "thread_id": "cmsg_01SCsueTRfbGAL8uTEpskGck2G2WSLuF4gH6Ntp8PnHqAU",
-    "exported_at": "2026-12-17T00:38:48Z",
+    "exported_at": "2026-12-17T00:49:04Z",
     "note": "Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md."
   },
   "messages": [
@@ -245,6 +245,27 @@
       "author": "Claude",
       "role": "assistant",
       "body": "The Results section now follows the RQ1 to RQ4 order, and each subsection has a table with the columns Category | # | Description | % | Representative studies. The paper is now 9 of the 10 allowed pages.\n\n**RQ1 (integration patterns):** Each study is now assigned to exactly one of Guerreiro's four reference patterns. If a study describes a central MCP ingress, it counts as gateway hub. Otherwise it is classified by where its servers run.\n- Gateway hub: 41 studies (50%)\n- Team remote service: 28 (34%)\n- Local stdio: 4 (5%)\n- Edge/serverless: 4 (5%)\n- Not stated: 5 (6%)\n\nThe table's second block lists the six other patterns the studies use, led by wrapper/adapter (49%). The text explains that these describe how a server is built, which is a separate question from where it runs.\n\n**RQ2:** 11 categories, split into exposed business systems and enabling infrastructure. While counting, I found the text said 15 studies for audit/observability when the correct number is 14, and fixed it.\n\n**RQ3:** the quality-attribute and tactics table, reformatted to the five columns.\n\n**RQ4:** research type, using Wieringa's categories.\n\nTo keep within the page limit, the tables use a slightly smaller font, and the RQ4 table is one column wide, showing 3 representative studies instead of 5. Representative studies are chosen with the strongest evidence first: evaluation research, then experience papers, then validation research.\n\n[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckK6VfeoovHqCX72yAsbYGu8",
+      "created_at": "2026-12-17T00:48:22Z",
+      "author": "Rodolfo",
+      "role": "user",
+      "body": "lets remove Research Question 4 and all related text"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckHZLnNcSaMyMKqbpAgyeDX8",
+      "created_at": "2026-12-17T00:48:26Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "I'm searching the paper for every RQ4 and research-type mention so I can remove them."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGck4FiHzKQUAuSSD48Xtmwsm7",
+      "created_at": "2026-12-17T00:49:04Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "RQ4 is gone, along with all the text that depended on it. The paper is still 9 pages.\n\nWhat I removed:\n- **Introduction:** the RQ4 item. It now reads \"three research questions\".\n- **Method:** the research-type facet (F6). The scheme now has five facets, F1–F5, and the Wieringa reference has dropped out of the bibliography.\n- **Results:** Section 4.4 and its table, including the year and venue breakdown and the count of 9 evaluation-research studies.\n- **Abstract:** \"research type\" and the sentence about scarce production evidence. It now names three facets.\n- **Discussion:** gap G5 (evidence maturity).\n- **Conclusion:** \"evaluation research beyond prototypes\" now reads \"empirical evaluation in real organisational settings\".\n\nI also corrected the contributions list in the introduction. It now mentions the reference-pattern classification and the quality-attribute/tactic mapping, and no longer refers to the old \"seven patterns\" catalogue. Separately, I fixed a missing apostrophe (\"book's tactics\").\n\n[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)"
     }
   ]
 }
