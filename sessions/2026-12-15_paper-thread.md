@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-16T23:46:00Z
+Exported: 2026-12-17T00:12:16Z
 
 ---
 
@@ -221,5 +221,43 @@ I also saved the search and screening scripts to `sms/scripts/`, which closes th
 [main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
 
 Attachments: `main.pdf`, `overleaf_upload.zip`
+
+---
+
+### **Rodolfo** · 2026-12-17T00:10:33Z
+
+add a figure similar to this one for the Results obtained through the execution of the primary study filtering process:
+
+Attachments: `image.png`
+
+---
+
+### **Claude** · 2026-12-17T00:10:40Z
+
+I'm computing the per-source counts at each filtering step, then I'll draw the figure in TikZ.
+
+---
+
+### **Claude** · 2026-12-17T00:12:16Z
+
+I added the filtering-process figure as Figure 1 on page 3, modelled on the one you sent. It replaces the old selection table, and the paper is now 8 pages.
+
+The figure has the same layout as yours: one row per source, grey bands showing the % filtered at each step, a merge circle, and the final **82** at the end of the arrow. It counts records through these steps:
+
+- **Steps 1–3, per source:**
+  - arXiv: 361, then 122, then 54
+  - OpenAlex: 1,647, then 695, then 325
+  - Semantic Scholar: 875, then 341, then 167
+  - Total: 2,883, then 1,158, then 546
+- **Step 4, combination:** removing duplicates leaves 334.
+- **Step 5, EC4 removal:** 210.
+- **Step 6, EC1 topic filter:** 97.
+- **Step 7, EC3 and EC5 removal:** 82.
+
+One thing to know: the search actually removed duplicates first and filtered afterwards. The two filters check each record on its own, so doing them in the figure's order gives the same counts. The caption explains how the per-source counts relate to the 1,783 unique records.
+
+The figure is drawn in TikZ in a new file, `figures/flow.tex`, which is now in the zip. When you upload to Overleaf, include it next to `bubble.pdf`.
+
+[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
 
 ---

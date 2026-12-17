@@ -1,0 +1,39 @@
+\begin{tikzpicture}[font=\sffamily\scriptsize, x=1cm, y=1cm]
+\definecolor{band}{gray}{0.85}\definecolor{src}{gray}{0.6}
+% column borders: S1 1.6-3.6, S2 3.6-5.6, S3 5.6-7.2, S4 7.2-9.2, S5 9.2-11.2, S6 11.2-13.2, S7 13.2-15.2
+\foreach \x/\t in {2.6/{Step 1:\\Initial\\search},4.6/{Step 2: Filter by MCP\\+ enterprise term\\(automated)},6.4/{Step 3:\\MCP in\\title\\(automated)},8.2/{Step 4:\\Combination\\(de-dupl.)},10.2/{Step 5:\\Language / not\\peer-reviewed\\(EC2, EC4)},12.2/{Step 6:\\Filter by\\topic (EC1)},14.2/{Step 7:\\Secondary / no text\\removal (EC3, EC5)}}
+  \node[align=center,font=\sffamily\scriptsize\bfseries,anchor=south] at (\x,4.5) {\t};
+\foreach \x in {1.6,3.6,5.6,7.2,9.2,11.2,13.2,15.2} \draw[dashed,thick] (\x,4.45) -- (\x,0.1);
+% per-source rows
+\foreach \y/\n/\a/\pa/\b/\pb/\c in {3.7/{arXiv}/{361}/{66\%}/{122}/{56\%}/{54}, 2.5/{OpenAlex}/{1,647}/{58\%}/{695}/{53\%}/{325}, 1.3/{Semantic\\Scholar}/{875}/{61\%}/{341}/{51\%}/{167}}{
+  \node[draw,thick,fill=src,minimum width=1.4cm,minimum height=0.75cm,align=center,font=\sffamily\scriptsize\bfseries] at (0.75,\y) {\n};
+  \fill[band] (3.6,\y+0.03) rectangle (7.2,\y+0.38);
+  \node[font=\sffamily\tiny\itshape] at (4.6,\y+0.2) {\pa\ filtered};
+  \node[font=\sffamily\tiny\itshape] at (6.4,\y+0.2) {\pb\ filtered};
+  \draw (1.45,\y) -- (7.2,\y);
+  \node[anchor=north west,font=\sffamily\small] at (1.6,\y) {\a};
+  \node[anchor=north west,font=\sffamily\small] at (3.6,\y) {\b};
+  \node[anchor=north west,font=\sffamily\small] at (5.6,\y) {\c};
+  \draw (7.2,\y) -- (7.55,2.5);
+}
+\draw[thick,fill=gray!30] (7.75,2.5) circle (0.2);
+% combined pipeline
+\fill[band] (7.95,2.53) rectangle (15.2,2.88);
+\node[font=\sffamily\tiny\itshape] at (8.6,2.71) {39\% duplicates};
+\node[font=\sffamily\tiny\itshape] at (10.2,2.71) {37\% filtered};
+\node[font=\sffamily\tiny\itshape] at (12.2,2.71) {54\% filtered};
+\node[font=\sffamily\tiny\itshape] at (14.2,2.71) {15\% filtered};
+\draw[-{Latex}] (7.95,2.5) -- (16.3,2.5);
+\node[anchor=north west,font=\sffamily\small] at (7.95,2.5) {334};
+\node[anchor=north west,font=\sffamily\small] at (9.2,2.5) {210};
+\node[anchor=north west,font=\sffamily\small] at (11.2,2.5) {97};
+\node[anchor=south,font=\sffamily\huge\bfseries] at (15.75,2.45) {82};
+% totals
+\node[fill=src,minimum width=1.5cm,minimum height=0.8cm,font=\sffamily\small\bfseries] at (0.75,0.4) {Total};
+\fill[band] (1.6,0.43) rectangle (7.2,0.8);
+\node[font=\sffamily\scriptsize\bfseries\itshape] at (4.6,0.61) {60\% filtered};
+\node[font=\sffamily\scriptsize\bfseries\itshape] at (6.4,0.61) {53\% filtered};
+\node[anchor=north west,font=\sffamily\small] at (1.6,0.43) {2,883};
+\node[anchor=north west,font=\sffamily\small] at (3.6,0.43) {1,158};
+\node[anchor=north west,font=\sffamily\small] at (5.6,0.43) {546};
+\end{tikzpicture}
