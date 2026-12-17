@@ -2,7 +2,7 @@
   "export": {
     "source": "Claude project 'SASI', thread 'Shape MCP enterprise integration paper'",
     "thread_id": "cmsg_01SCsueTRfbGAL8uTEpskGck2G2WSLuF4gH6Ntp8PnHqAU",
-    "exported_at": "2026-12-17T00:15:47Z",
+    "exported_at": "2026-12-17T00:18:01Z",
     "note": "Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md."
   },
   "messages": [
@@ -179,6 +179,27 @@
       "author": "Claude",
       "role": "assistant",
       "body": "EC2 (language) didn't remove anything that the other criteria hadn't already caught. Six candidates were in Swedish, Spanish or Finnish, and all six were theses or Zenodo deposits, so EC4 had already excluded them.\n\nThe figure and text didn't show EC2 at all, so I've made it visible now:\n- **Figure 1:** Step 5 is now labelled \"Language / not peer-reviewed (EC2, EC4)\", and I shortened the header text so it no longer overlaps.\n- **Method section:** a new sentence explains the six-way overlap, and the exclusion count now reads \"124 under EC2/EC4\".\n\nThe counts are unchanged and the paper is still 8 pages. The updated [main.pdf](/mnt/project-files/sms/paper/main.pdf) and [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip) are in the project folder."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckGVB3nBSLr8eHDGey2D7w8x",
+      "created_at": "2026-12-17T00:17:11Z",
+      "author": "Rodolfo",
+      "role": "user",
+      "body": "there are many acronyms whose meaning isn't described in the first usage. this should be fixed"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckBdJrefkMSom3b4g2Au9PmM",
+      "created_at": "2026-12-17T00:17:12Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "I'm going through the text for acronyms that aren't spelled out the first time they appear."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckTX4B4Pv1cp8vvc2nmJo4c6",
+      "created_at": "2026-12-17T00:18:01Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "Every acronym is now spelled out the first time it appears, and the paper is still 8 pages.\n\nBecause the abstract is often read on its own, I spell acronyms out once in the abstract and again at their first use in the main text.\n\n- **Abstract:** API, ERP, CRM and IAM.\n- **Introduction:** EIS, REST, API, AI, JSON-RPC, IDE, HTTP, LLM and RQ.\n- **Background:** URI, ERP, CRM, HR, DB, DWH, BPM, OT, MES, iPaaS, IAM, IdP, A2A, ACP and ANP.\n- **Method:** IC, EC and the facets F1–F6.\n- **Patterns table:** SQL, FHIR, SDC, OPC UA, AAS, CRUD and IDL.\n- **Results:** DLP, PII and NIST SP.\n\nI also changed \"clinical IS\" to \"clinical systems\" in Figure 3. I left names that are not abbreviations used as terms (IEEE, ACM, MDPI, CEUR, SAP, OAuth) as they are.\n\n[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)"
     }
   ]
 }

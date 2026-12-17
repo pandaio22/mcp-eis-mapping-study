@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T00:15:47Z
+Exported: 2026-12-17T00:18:01Z
 
 ---
 
@@ -277,5 +277,36 @@ The figure and text didn't show EC2 at all, so I've made it visible now:
 - **Method section:** a new sentence explains the six-way overlap, and the exclusion count now reads "124 under EC2/EC4".
 
 The counts are unchanged and the paper is still 8 pages. The updated [main.pdf](/mnt/project-files/sms/paper/main.pdf) and [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip) are in the project folder.
+
+---
+
+### **Rodolfo** · 2026-12-17T00:17:11Z
+
+there are many acronyms whose meaning isn't described in the first usage. this should be fixed
+
+---
+
+### **Claude** · 2026-12-17T00:17:12Z
+
+I'm going through the text for acronyms that aren't spelled out the first time they appear.
+
+---
+
+### **Claude** · 2026-12-17T00:18:01Z
+
+Every acronym is now spelled out the first time it appears, and the paper is still 8 pages.
+
+Because the abstract is often read on its own, I spell acronyms out once in the abstract and again at their first use in the main text.
+
+- **Abstract:** API, ERP, CRM and IAM.
+- **Introduction:** EIS, REST, API, AI, JSON-RPC, IDE, HTTP, LLM and RQ.
+- **Background:** URI, ERP, CRM, HR, DB, DWH, BPM, OT, MES, iPaaS, IAM, IdP, A2A, ACP and ANP.
+- **Method:** IC, EC and the facets F1–F6.
+- **Patterns table:** SQL, FHIR, SDC, OPC UA, AAS, CRUD and IDL.
+- **Results:** DLP, PII and NIST SP.
+
+I also changed "clinical IS" to "clinical systems" in Figure 3. I left names that are not abbreviations used as terms (IEEE, ACM, MDPI, CEUR, SAP, OAuth) as they are.
+
+[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
 
 ---
