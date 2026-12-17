@@ -20,6 +20,7 @@ Each prompt links to its verbatim file; each row lists the commits it produced.
 | 013 | 2026-12-17 01:04 | [Replace Figure 2 with publication chronology](prompts/013-chronology-figure.md) | Layered reference figure removed; quarterly chronology by type and venue added (OpenAlex metadata); 8 pages | `371b122` |
 | 014 | 2026-12-17 01:10 | [Threat to validity: databases not searched](prompts/014-threat-more-databases.md) | Selection threat: ACM DL, IEEE Xplore, SpringerLink, ScienceDirect, Google Scholar not queried directly | `d80f9fa` |
 | 015 | 2026-12-17 01:13 | [Replace Acknowledgments with Provenance and AI use](prompts/015-provenance-ai-use.md) | Acknowledgments removed; Provenance and AI use section (model, repo link, benefits, improvements) | `d7e6da8` |
+| manual | 2026-12-17 01:28 | Author's local edits (repo thread) | Affiliation set to SASI / Advanced Studies Diploma, IST, ULisboa; "16 December 2026" → "December 2026" (2 places) | `c20e5f5` |
 
 ## Open items from the first draft
 
