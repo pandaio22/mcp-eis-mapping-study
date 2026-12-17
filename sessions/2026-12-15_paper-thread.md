@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T00:18:01Z
+Exported: 2026-12-17T00:28:16Z
 
 ---
 
@@ -306,6 +306,44 @@ Because the abstract is often read on its own, I spell acronyms out once in the 
 - **Results:** DLP, PII and NIST SP.
 
 I also changed "clinical IS" to "clinical systems" in Figure 3. I left names that are not abbreviations used as terms (IEEE, ACM, MDPI, CEUR, SAP, OAuth) as they are.
+
+[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
+
+---
+
+### **Rodolfo** · 2026-12-17T00:25:28Z
+
+-Now lets discuss the research questions. RQ3 must be changed to "Which architectural qualities do the study address and with which tactics?"
+
+For context, the definition of architectural qualities and tactics should comply with the book "Software Architecture in Practice". Ill paste it here for context.
+
+Attachments: `Software Architecture in Practice, 4th Edition.pdf`
+
+---
+
+### **Claude** · 2026-12-17T00:25:40Z
+
+I'll start by pulling the quality-attribute and tactic definitions from the book, then re-code the 82 studies against them.
+
+---
+
+### **Claude** · 2026-12-17T00:28:16Z
+
+RQ3 now uses your wording, and the analysis is redone with Bass, Clements & Kazman's (4th ed.) quality attributes and tactics. The tactic names come from the book's tactic figures. The paper is still 8 pages.
+
+**What changed in the paper**
+- **Background:** a short new subsection defines *quality attribute* and *tactic* following the book, which is now cited.
+- **Method:** facet F5 is now "quality attribute and tactic". A study only gets a quality attribute if it explicitly targets it with a mechanism that matches one of the book's tactics.
+- **Results:** Section 4.4 is rewritten, with a new table of quality attributes and their tactics. The abstract and conclusion are updated to match.
+
+**What the re-coding found**
+- 73 of the 82 studies address at least one quality attribute.
+- **Security, 49 studies.** Almost all of it is *resist attacks*: authenticate actors and authorize actors (32 each), identify actors and limit access (24 each). *Recover from attacks* is mostly audit (20). *React to attacks* (revoke access, restrict login, inform actors) doesn't appear at all, which is a gap worth noting.
+- **Integrability, 32 studies.** Mostly tailor interface and discover. I also show that the RQ1 patterns are built from integrability tactics: the gateway is use an intermediary plus restrict communication paths, and wrappers are encapsulate plus tailor interface.
+- **Performance, 17 studies.** Mostly increase resources, introduce concurrency and caching.
+- **Safety (4) and availability (1)** are barely addressed. No study targets deployability, modifiability, testability, energy efficiency or usability.
+
+**Please check:** I re-coded the studies from the earlier abstract-level codes and wrote down the mapping rules. The new columns in [extraction.csv](/mnt/project-files/sms/extraction.csv) show each study's attributes and tactics, so they're easy to spot-check. I also renamed "Clinical IS" in Figure 2.
 
 [main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
 

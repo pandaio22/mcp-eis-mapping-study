@@ -22,7 +22,7 @@ with open(OUT+'primary.bib','w') as f:
 pat_order=['GW','WR','ORCH','DOM','NAT','GEN','EVT']
 pat_lab={'GW':'Gateway / proxy hub','WR':'Wrapper / adapter','ORCH':'Agent orchestration','DOM':'Domain-oriented facade','NAT':'Vendor-native endpoint','GEN':'Spec-driven generation','EVT':'Event-driven bridge'}
 comp_order=['APIS','LEG','ERP','CRM','HR','FIN','ECOM','DB','DWH','DATA','DOCS','BPM','OT','HEALTH','IAM','POL','AUD','REG','APIM','BUS','K8S']
-comp_lab={'APIS':'Enterprise APIs','LEG':'Legacy systems','ERP':'ERP','CRM':'CRM','HR':'HR / payroll','FIN':'Core banking / finance','ECOM':'E-commerce','DB':'Operational DB','DWH':'DWH / BI','DATA':'Data platform / spaces','DOCS':'Search / documents','BPM':'BPM / workflow','OT':'OT / MES / AAS','HEALTH':'Clinical IS (FHIR)','IAM':'IAM / IdP','POL':'Policy engine / DLP','AUD':'Audit / observability','REG':'Registry / catalogue','APIM':'API management','BUS':'Event bus / ESB','K8S':'Cloud runtime'}
+comp_lab={'APIS':'Enterprise APIs','LEG':'Legacy systems','ERP':'ERP','CRM':'CRM','HR':'HR / payroll','FIN':'Core banking / finance','ECOM':'E-commerce','DB':'Operational DB','DWH':'DWH / BI','DATA':'Data platform / spaces','DOCS':'Search / documents','BPM':'BPM / workflow','OT':'OT / MES / AAS','HEALTH':'Clinical systems (FHIR)','IAM':'IAM / IdP','POL':'Policy engine / DLP','AUD':'Audit / observability','REG':'Registry / catalogue','APIM':'API management','BUS':'Event bus / ESB','K8S':'Cloud runtime'}
 M=collections.Counter()
 for r in d:
     c=r['cls']; comps=set(c['backend'].split(';')+c['infra'].split(';'))-{'-'}
