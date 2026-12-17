@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T00:12:16Z
+Exported: 2026-12-17T00:15:47Z
 
 ---
 
@@ -259,5 +259,23 @@ One thing to know: the search actually removed duplicates first and filtered aft
 The figure is drawn in TikZ in a new file, `figures/flow.tex`, which is now in the zip. When you upload to Overleaf, include it next to `bubble.pdf`.
 
 [main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
+
+---
+
+### **Rodolfo** · 2026-12-17T00:15:07Z
+
+where is the EC2 filter?
+
+---
+
+### **Claude** · 2026-12-17T00:15:47Z
+
+EC2 (language) didn't remove anything that the other criteria hadn't already caught. Six candidates were in Swedish, Spanish or Finnish, and all six were theses or Zenodo deposits, so EC4 had already excluded them.
+
+The figure and text didn't show EC2 at all, so I've made it visible now:
+- **Figure 1:** Step 5 is now labelled "Language / not peer-reviewed (EC2, EC4)", and I shortened the header text so it no longer overlaps.
+- **Method section:** a new sentence explains the six-way overlap, and the exclusion count now reads "124 under EC2/EC4".
+
+The counts are unchanged and the paper is still 8 pages. The updated [main.pdf](/mnt/project-files/sms/paper/main.pdf) and [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip) are in the project folder.
 
 ---

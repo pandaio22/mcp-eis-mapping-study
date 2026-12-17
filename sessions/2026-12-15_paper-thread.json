@@ -2,7 +2,7 @@
   "export": {
     "source": "Claude project 'SASI', thread 'Shape MCP enterprise integration paper'",
     "thread_id": "cmsg_01SCsueTRfbGAL8uTEpskGck2G2WSLuF4gH6Ntp8PnHqAU",
-    "exported_at": "2026-12-17T00:12:16Z",
+    "exported_at": "2026-12-17T00:15:47Z",
     "note": "Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md."
   },
   "messages": [
@@ -165,6 +165,20 @@
       "author": "Claude",
       "role": "assistant",
       "body": "I added the filtering-process figure as Figure 1 on page 3, modelled on the one you sent. It replaces the old selection table, and the paper is now 8 pages.\n\nThe figure has the same layout as yours: one row per source, grey bands showing the % filtered at each step, a merge circle, and the final **82** at the end of the arrow. It counts records through these steps:\n\n- **Steps 1–3, per source:**\n  - arXiv: 361, then 122, then 54\n  - OpenAlex: 1,647, then 695, then 325\n  - Semantic Scholar: 875, then 341, then 167\n  - Total: 2,883, then 1,158, then 546\n- **Step 4, combination:** removing duplicates leaves 334.\n- **Step 5, EC4 removal:** 210.\n- **Step 6, EC1 topic filter:** 97.\n- **Step 7, EC3 and EC5 removal:** 82.\n\nOne thing to know: the search actually removed duplicates first and filtered afterwards. The two filters check each record on its own, so doing them in the figure's order gives the same counts. The caption explains how the per-source counts relate to the 1,783 unique records.\n\nThe figure is drawn in TikZ in a new file, `figures/flow.tex`, which is now in the zip. When you upload to Overleaf, include it next to `bubble.pdf`.\n\n[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckGgaFNvyF8GrBbwbtCadRvN",
+      "created_at": "2026-12-17T00:15:07Z",
+      "author": "Rodolfo",
+      "role": "user",
+      "body": "where is the EC2 filter?"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckVYgRCjQLRM1XMGVUpCbJBi",
+      "created_at": "2026-12-17T00:15:47Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "EC2 (language) didn't remove anything that the other criteria hadn't already caught. Six candidates were in Swedish, Spanish or Finnish, and all six were theses or Zenodo deposits, so EC4 had already excluded them.\n\nThe figure and text didn't show EC2 at all, so I've made it visible now:\n- **Figure 1:** Step 5 is now labelled \"Language / not peer-reviewed (EC2, EC4)\", and I shortened the header text so it no longer overlaps.\n- **Method section:** a new sentence explains the six-way overlap, and the exclusion count now reads \"124 under EC2/EC4\".\n\nThe counts are unchanged and the paper is still 8 pages. The updated [main.pdf](/mnt/project-files/sms/paper/main.pdf) and [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip) are in the project folder."
     }
   ]
 }
