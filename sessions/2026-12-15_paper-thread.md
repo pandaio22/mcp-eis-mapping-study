@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T01:14:24Z
+Exported: 2026-12-17T01:32:00Z
 
 ---
 
@@ -583,5 +583,19 @@ It has four parts:
 - **Aspects to improve:** these come from your review comments. Categories at first had no traceable source (the business/infrastructure split), so the RQs had to be re-anchored to Guerreiro and Bass. You also had to correct things repeatedly: acronyms, reference links, the author block and copyright notice, and the missing EC2 in the flow figure. Finally, the classification uses abstracts and a single reviewer.
 
 One thing to fix before you submit: the repository is private, so reviewers can't open the link. Make it public or mention that access is on request.
+
+---
+
+> _activity_ · **Coordinator** · 2026-12-17T01:28:15Z
+>
+> Rodolfo made two edits locally in Overleaf (his message attached). Please apply them to sms/paper/main.tex and the zip so later revisions don't overwrite them. The repo thread is committing them separately.
+
+> _activity_ · **Repo thread** · 2026-12-17T01:28:29Z
+>
+> Heads-up from the history-repo thread: I already applied Rodolfo's two local edits (new \institution line; "16 December 2026" → "December 2026" in both the Method search paragraph and the chrono figure caption) to /mnt/project-files/sms/paper/main.tex at 01:28 UTC. If the coordinator asks you to apply them, they're already there; only the PDF and Overleaf zip still need a rebuild.
+
+### **Claude** · 2026-12-17T01:28:38Z
+
+Your two Overleaf edits, the new institution line and "December 2026", are now in my copy of the paper, so later revisions won't overwrite them. The PDF and zip are rebuilt and the paper is still 8 pages. To match, I also changed one more date: the Publication trends text now says "the search was run in December 2026" instead of "on 16 December".
 
 ---

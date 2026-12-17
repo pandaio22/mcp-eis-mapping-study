@@ -2,7 +2,7 @@
   "export": {
     "source": "Claude project 'SASI', thread 'Shape MCP enterprise integration paper'",
     "thread_id": "cmsg_01SCsueTRfbGAL8uTEpskGck2G2WSLuF4gH6Ntp8PnHqAU",
-    "exported_at": "2026-12-17T01:14:24Z",
+    "exported_at": "2026-12-17T01:32:00Z",
     "note": "Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md."
   },
   "messages": [
@@ -388,6 +388,29 @@
       "author": "Claude",
       "role": "assistant",
       "body": "Acknowledgments is gone, and an unnumbered \"Provenance and AI Use\" section now sits before the references. The paper is still 8 pages.\n\nIt has four parts:\n- **How AI was used:** you set the topic, the RQs, the reference frameworks (Guerreiro and Bass) and the structure. Claude Opus 5.5, used through Claude Code, wrote and ran the search and classification scripts, proposed the screening and coding from abstracts, made the tables and figures, and drafted the LaTeX. You reviewed every revision.\n- **Documentation:** a link to github.com/pandaio22/mcp-eis-mapping-study, which holds your verbatim prompts, the scripts, the exported sessions and a change log mapping each prompt to its commit.\n- **Positive aspects:** it made a three-database search and 82 classifications feasible within a course timeline, every step can be re-run from scripts, and structural changes carried through consistently.\n- **Aspects to improve:** these come from your review comments. Categories at first had no traceable source (the business/infrastructure split), so the RQs had to be re-anchored to Guerreiro and Bass. You also had to correct things repeatedly: acronyms, reference links, the author block and copyright notice, and the missing EC2 in the flow figure. Finally, the classification uses abstracts and a single reviewer.\n\nOne thing to fix before you submit: the repository is private, so reviewers can't open the link. Make it public or mention that access is on request."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGck8NK4GSvo8FqygzeErVEfJK",
+      "created_at": "2026-12-17T01:28:15Z",
+      "author": "Coordinator",
+      "role": "coordinator",
+      "kind": "activity",
+      "body": "Rodolfo made two edits locally in Overleaf (his message attached). Please apply them to sms/paper/main.tex and the zip so later revisions don't overwrite them. The repo thread is committing them separately."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckVzvrfWTvW66bcF7Lx9X6wA",
+      "created_at": "2026-12-17T01:28:29Z",
+      "author": "Repo thread",
+      "role": "assistant",
+      "kind": "activity",
+      "body": "Heads-up from the history-repo thread: I already applied Rodolfo's two local edits (new \\institution line; \"16 December 2026\" → \"December 2026\" in both the Method search paragraph and the chrono figure caption) to /mnt/project-files/sms/paper/main.tex at 01:28 UTC. If the coordinator asks you to apply them, they're already there; only the PDF and Overleaf zip still need a rebuild."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckGXKCZW4xLicSBPutURXypn",
+      "created_at": "2026-12-17T01:28:38Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "Your two Overleaf edits, the new institution line and \"December 2026\", are now in my copy of the paper, so later revisions won't overwrite them. The PDF and zip are rebuilt and the paper is still 8 pages. To match, I also changed one more date: the Publication trends text now says \"the search was run in December 2026\" instead of \"on 16 December\"."
     }
   ]
 }
