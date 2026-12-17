@@ -2,7 +2,7 @@
   "export": {
     "source": "Claude project 'SASI', thread 'Shape MCP enterprise integration paper'",
     "thread_id": "cmsg_01SCsueTRfbGAL8uTEpskGck2G2WSLuF4gH6Ntp8PnHqAU",
-    "exported_at": "2026-12-17T00:58:58Z",
+    "exported_at": "2026-12-17T01:01:23Z",
     "note": "Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md."
   },
   "messages": [
@@ -310,6 +310,27 @@
       "author": "Claude",
       "role": "assistant",
       "body": "RQ2 now uses the categories from Guerreiro's lecture, so every category in the paper traces back to the course slides. The paper is still 9 pages.\n\n**New categories**\n- **Six technology-stack layers** (slides 69–74). Counts are studies involving each layer:\n  - Messaging: 2\n  - Microservice: 43\n  - Serverless: 4\n  - Data management: 21\n  - API gateways: 44\n  - BPM: 4\n- **Four cross-cutting areas of architectural change** (slide 39):\n  - API management and governance: 34\n  - Identity and access: 25\n  - Operations and lifecycle: 19\n  - Networking: 0\n\n**What changed in the paper**\n- **Background:** the EIS subsection now defines the categories from the lecture. Systems of record (ERP, CRM, HR, finance) and OT/clinical systems are placed in the microservice layer.\n- **RQ wording and method:** the RQ2 wording, facets F3/F4, the abstract and the conclusion all follow the new terms.\n- **RQ2 table:** rebuilt with the new categories.\n- **Figure 2:** now crosses RQ1's reference patterns against these layers, so both RQs use the same course framework.\n- **RQ2 discussion:** the gateway and microservice layers dominate. Messaging and BPM are nearly empty, and no study treats networking.\n\nI listed Networking in the table with 0 studies rather than dropping it, because the empty category is itself a finding.\n\nWhile doing this, I found that the RQ1 table rebuild had dropped the expansions for SQL, FHIR, SDC, OPC UA, AAS and CRUD. I've restored them and defined IAM, DLP and BI at their first use.\n\n[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckK6F4kYgpxnzSaRVA4PvcMs",
+      "created_at": "2026-12-17T01:00:17Z",
+      "author": "Rodolfo",
+      "role": "user",
+      "body": "remove RQ2 and all text references to it"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckQJTbb4fXViNrzjPPvLf7xA",
+      "created_at": "2026-12-17T01:00:28Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "I'm finding every RQ2-dependent passage first, then I'll remove them and renumber RQ3 as RQ2."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGck49CYkMApBvbkkUpFvZtf6U",
+      "created_at": "2026-12-17T01:01:23Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "I removed RQ2 (EIS components). The paper now has two research questions: RQ1 on integration patterns and RQ2 on quality attributes and tactics (the old RQ3, renumbered). It's down to 7 pages, which leaves 3 spare.\n\n**What I removed**\n- **Background:** the EIS components subsection.\n- **Method:** the two facets that only served RQ2. The scheme now has three facets, F1–F3.\n- **Results:** the RQ2 section, its table and the bubble figure. `bubble.pdf` is no longer in the zip.\n- **Discussion:** gaps G1 (systems of record) and G2 (middleware bypassed), because both rested on RQ2 counts. The remaining gaps are now G1 (synchronous bias) and G2 (mission-critical environments).\n- **Abstract, contributions and conclusion:** the sentences built on RQ2 findings.\n\n**Changes you should check**\n- I reworded the overarching question, because \"EIS components\" no longer has an RQ behind it. It now reads: \"What architectural integration patterns are used to expose enterprise services to agentic workflows over MCP, and which architectural qualities do they address?\" Change it if you'd rather phrase it differently.\n- ERP, CRM, HR, IAM and BPM had been spelled out in the deleted section. They are now defined at their new first use.\n- The layered reference figure in the Discussion stays. I relabelled its bottom box \"Back-end systems\" and wrote its contents out in full.\n- The bibliography fell from 93 to 70 entries, because primary studies cited only in the RQ2 section are no longer cited anywhere. They are still counted among the 82 in `extraction.csv`.\n\n[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)"
     }
   ]
 }

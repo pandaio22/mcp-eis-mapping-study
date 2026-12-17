@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T00:58:58Z
+Exported: 2026-12-17T01:01:23Z
 
 ---
 
@@ -480,6 +480,39 @@ RQ2 now uses the categories from Guerreiro's lecture, so every category in the p
 I listed Networking in the table with 0 studies rather than dropping it, because the empty category is itself a finding.
 
 While doing this, I found that the RQ1 table rebuild had dropped the expansions for SQL, FHIR, SDC, OPC UA, AAS and CRUD. I've restored them and defined IAM, DLP and BI at their first use.
+
+[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
+
+---
+
+### **Rodolfo** · 2026-12-17T01:00:17Z
+
+remove RQ2 and all text references to it
+
+---
+
+### **Claude** · 2026-12-17T01:00:28Z
+
+I'm finding every RQ2-dependent passage first, then I'll remove them and renumber RQ3 as RQ2.
+
+---
+
+### **Claude** · 2026-12-17T01:01:23Z
+
+I removed RQ2 (EIS components). The paper now has two research questions: RQ1 on integration patterns and RQ2 on quality attributes and tactics (the old RQ3, renumbered). It's down to 7 pages, which leaves 3 spare.
+
+**What I removed**
+- **Background:** the EIS components subsection.
+- **Method:** the two facets that only served RQ2. The scheme now has three facets, F1–F3.
+- **Results:** the RQ2 section, its table and the bubble figure. `bubble.pdf` is no longer in the zip.
+- **Discussion:** gaps G1 (systems of record) and G2 (middleware bypassed), because both rested on RQ2 counts. The remaining gaps are now G1 (synchronous bias) and G2 (mission-critical environments).
+- **Abstract, contributions and conclusion:** the sentences built on RQ2 findings.
+
+**Changes you should check**
+- I reworded the overarching question, because "EIS components" no longer has an RQ behind it. It now reads: "What architectural integration patterns are used to expose enterprise services to agentic workflows over MCP, and which architectural qualities do they address?" Change it if you'd rather phrase it differently.
+- ERP, CRM, HR, IAM and BPM had been spelled out in the deleted section. They are now defined at their new first use.
+- The layered reference figure in the Discussion stays. I relabelled its bottom box "Back-end systems" and wrote its contents out in full.
+- The bibliography fell from 93 to 70 entries, because primary studies cited only in the RQ2 section are no longer cited anywhere. They are still counted among the 82 in `extraction.csv`.
 
 [main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
 
