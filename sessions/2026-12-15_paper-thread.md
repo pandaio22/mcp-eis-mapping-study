@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T00:28:16Z
+Exported: 2026-12-17T00:38:48Z
 
 ---
 
@@ -344,6 +344,45 @@ RQ3 now uses your wording, and the analysis is redone with Bass, Clements & Kazm
 - **Safety (4) and availability (1)** are barely addressed. No study targets deployability, modifiability, testability, energy efficiency or usability.
 
 **Please check:** I re-coded the studies from the earlier abstract-level codes and wrote down the mapping rules. The new columns in [extraction.csv](/mnt/project-files/sms/extraction.csv) show each study's attributes and tactics, so they're easy to spot-check. I also renamed "Clinical IS" in Figure 2.
+
+[main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
+
+---
+
+### **Rodolfo** · 2026-12-17T00:36:35Z
+
+For the Integration patterns subsection, the patterns to be used as reference for the classification are the ones defined in Sérgio Guerreiro Model COntext Protocol lecture slides: local stdio, team remote service, Edge/serverless and gateway hub. Other relevant patterns identified in the studies can be added.
+
+Each subsection of the Results section (for RQ1, RQ2, RQ3 and RQ4) must have a table with the corresponding classification category, the # (number) of studies, description (similar to intent and structure), Percentage and Representative studies (identified by ref number)
+
+---
+
+### **Claude** · 2026-12-17T00:36:49Z
+
+I'm re-classifying RQ1 against Guerreiro's four reference patterns first, then building the four tables from the data.
+
+---
+
+### **Claude** · 2026-12-17T00:38:48Z
+
+The Results section now follows the RQ1 to RQ4 order, and each subsection has a table with the columns Category | # | Description | % | Representative studies. The paper is now 9 of the 10 allowed pages.
+
+**RQ1 (integration patterns):** Each study is now assigned to exactly one of Guerreiro's four reference patterns. If a study describes a central MCP ingress, it counts as gateway hub. Otherwise it is classified by where its servers run.
+- Gateway hub: 41 studies (50%)
+- Team remote service: 28 (34%)
+- Local stdio: 4 (5%)
+- Edge/serverless: 4 (5%)
+- Not stated: 5 (6%)
+
+The table's second block lists the six other patterns the studies use, led by wrapper/adapter (49%). The text explains that these describe how a server is built, which is a separate question from where it runs.
+
+**RQ2:** 11 categories, split into exposed business systems and enabling infrastructure. While counting, I found the text said 15 studies for audit/observability when the correct number is 14, and fixed it.
+
+**RQ3:** the quality-attribute and tactics table, reformatted to the five columns.
+
+**RQ4:** research type, using Wieringa's categories.
+
+To keep within the page limit, the tables use a slightly smaller font, and the RQ4 table is one column wide, showing 3 representative studies instead of 5. Representative studies are chosen with the strongest evidence first: evaluation research, then experience papers, then validation research.
 
 [main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
 
