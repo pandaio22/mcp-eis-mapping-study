@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T01:01:23Z
+Exported: 2026-12-17T01:07:13Z
 
 ---
 
@@ -515,5 +515,35 @@ I removed RQ2 (EIS components). The paper now has two research questions: RQ1 on
 - The bibliography fell from 93 to 70 entries, because primary studies cited only in the RQ2 section are no longer cited anywhere. They are still counted among the 82 in `extraction.csv`.
 
 [main.pdf](/mnt/project-files/sms/paper/main.pdf) · [overleaf_upload.zip](/mnt/project-files/sms/overleaf_upload.zip)
+
+---
+
+### **Rodolfo** · 2026-12-17T01:04:31Z
+
+remove figure 2 and text references to it. in the discussion add a figure and text references to the chronological distribution of the 82 studies, by publication type and by venue
+
+---
+
+### **Claude** · 2026-12-17T01:04:38Z
+
+I'm pulling publication dates, types and venues for the 82 studies from OpenAlex to build the new figure.
+
+---
+
+### **Claude** · 2026-12-17T01:07:13Z
+
+I removed the layered reference-view figure and added a chronology figure to the Discussion. The paper builds cleanly at **8 pages**.
+
+**What changed**
+- **Old Figure 2 is gone.** Its prose is kept as §5.2, now called "An architectural reading of the results", with no reference to a figure. Contribution (iv) and the last sentence of the abstract no longer mention a "layered reference view".
+- **New §5.1 "Publication trends"** comes with a full-width Figure 2. It has two panels of quarterly stacked bars from 2025 Q1 to 2026 Q4: (a) by publication type and (b) by venue.
+  - **Volume:** only 7 studies appeared in the first three quarters of 2025. There were 10 in 2025 Q4 and 65 in 2026, peaking at 22 in 2026 Q3. Q4 2026 only runs to 16 December.
+  - **By type:** 34 journal articles (41%), 30 conference papers (37%) and 18 preprints (22%).
+  - **By venue:** IEEE 21, arXiv/TechRxiv 18, ACM 2, and Elsevier/MDPI/SAGE/CEUR/JUCS 6 together. The remaining 35 (43%) are spread over other publishers. The text argues there is no established venue for this topic yet.
+- The abstract has one new sentence on the 2026 growth.
+
+One thing to check: five studies have no venue in OpenAlex (C085, C184, C270, C327, C331), so they are counted under "Other". The text says so.
+
+To update Overleaf, upload the zip, which now includes `figures/chrono.pdf`.
 
 ---

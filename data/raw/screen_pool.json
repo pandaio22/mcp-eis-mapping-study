@@ -116,7 +116,31 @@
    "Fatemeh Stodt",
    "Christoph Reich",
    "Jan Stodt"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Validate Input",
+    "Verify Message Integrity",
+    "Separate Entities",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-05-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE/IFIP Network Operations and Management Symposium (NOMS)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "A Gateway Architecture for Enterprise MCP Authentication: Unifying Heterogeneous Auth, Identity Delegation, and the User / Non-User Persona Problem",
@@ -146,7 +170,30 @@
    "Suraj Kumar",
    "Amy Wang",
    "Srinivasan Manoharan"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV",
+   "X_IAM",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-08-11",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "A Large-Scale Dataset of MCP Implementations on GitHub",
@@ -248,7 +295,28 @@
   "authors": [
    "Bennet Gerlach",
    "Stefan Fischer"
-  ]
+  ],
+  "qa": {
+   "Safety": [
+    "Limit Consequences",
+    "Barrier",
+    "Sanity Checking"
+   ],
+   "Integrability": [
+    "Abstract Common Services"
+   ]
+  },
+  "layers": [
+   "MS",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-09-25",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "A Scalable Architecture for Remote Model Context Protocol Servers in Enterprise Database Environments",
@@ -276,7 +344,30 @@
   "authors": [
    "Mohankrishna Kothapalli",
    "Dharanidhar Vuppu"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors"
+   ],
+   "Performance": [
+    "Increase Resources",
+    "Maintain Multiple Copies of Data"
+   ]
+  },
+  "layers": [
+   "DATA",
+   "X_IAM",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2025-11-30",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Computer Trends and Technology",
+   "publisher": "Seventh Sense Research Group"
+  }
  },
  {
   "title": "A Semantic-Consistent Privacy Middleware for MCP-Driven Penetration Testing",
@@ -381,7 +472,29 @@
    "Koki Watarai",
    "Satoshi Okada",
    "Takuho Mitsunaga"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Validate Input",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2025-10-06",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE International Conference on Computing (ICOCO)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Advancing Multi-Agent Systems Through Model Context Protocol: Architecture, Implementation, and Applications",
@@ -456,7 +569,22 @@
    "John Selvaraj Arulappan",
    "Velu Natarajan",
    "Santosh Vasudevan"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Introduce Concurrency"
+   ]
+  },
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-06-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE International Conference on AI and Data Analytics (ICAD)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Agent2Tool: MCP-Enhanced Reliable Integration of LLM Agents and Legacy Optimization Solvers",
@@ -512,7 +640,24 @@
   },
   "authors": [
    "Raghava Chellu"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Increase Resources"
+   ]
+  },
+  "layers": [
+   "DATA",
+   "SLS",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-05-30",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Computer Applications",
+   "publisher": "Foundation of Computer Science"
+  }
  },
  {
   "title": "Agentic Interoperability for Enterprise Marketing: MCP, Agent-to-Agent Systems, and the Emerging Multi-Agent Stack",
@@ -553,7 +698,25 @@
   },
   "authors": [
    "Vamshi Krishna Malthummeda"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors"
+   ]
+  },
+  "layers": [
+   "MS",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-01-01",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of AI BigData Computational and Management Studies",
+   "publisher": null
+  }
  },
  {
   "title": "AGENTIS: Mapping MCP and A2A Protocols to the ETSI ENI Multi-Agent Interface Model for Autonomous Network Management",
@@ -794,7 +957,26 @@
    "Pavel Solovev",
    "Anton Kharitonov",
    "Anna O. Kolomytseva"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Introduce Concurrency"
+   ],
+   "Integrability": [
+    "Use an Intermediary"
+   ]
+  },
+  "layers": [
+   "BPM",
+   "MSG"
+  ],
+  "pub": {
+   "date": "2026-09-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "International Russian Automation Conference (RusAutoCon)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "An MCP-Based Conversational Agent Web System for Automated Design System Generation Targeting Peruvian MSMEs",
@@ -837,7 +1019,18 @@
    "Nei Rin Zara Lwin",
    "Kyaw Kyaw Oo",
    "Si Thu Aung"
-  ]
+  ],
+  "qa": {},
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-08-20",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Computer Applications",
+   "publisher": "Foundation of Computer Science"
+  }
  },
  {
   "title": "An Ontology-Driven MCP Agent Framework for Ensuring Integrity in Architectural Structural Design",
@@ -893,7 +1086,24 @@
   "authors": [
    "\u0413.\u0410. \u041d\u0418\u0416\u041d\u0418\u0427\u0415\u041d\u041a\u041e",
    "Valeriy Pavlov"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Tailor Interface",
+    "Orchestrate"
+   ]
+  },
+  "layers": [
+   "DATA",
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-05-04",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "All-Russian Scientific and Practical Conference \"Education-Science-Practice\"",
+   "publisher": null
+  }
  },
  {
   "title": "Applying Model Context Protocol for Offline Small Language Models in Industrial Data Management",
@@ -926,7 +1136,26 @@
    "Yu-Tzu Hung",
    "Sing-Cih Jhang",
    "Pei-Yu Chou"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Limit Exposure"
+   ],
+   "Performance": [
+    "Increase Efficiency"
+   ]
+  },
+  "layers": [
+   "DATA",
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-04-07",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE Eurasia Conference on IOT, Communication and Engineering (ECICE)",
+   "publisher": null
+  }
  },
  {
   "title": "ArcGIS Pro MCP 1.2.0",
@@ -967,7 +1196,33 @@
   },
   "authors": [
    "Rajesh Ediga"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Limit Exposure",
+    "Audit"
+   ],
+   "Safety": [
+    "Barrier"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-01-01",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Artificial Intelligence and Machine Learning",
+   "publisher": "SvedbergOpen"
+  }
  },
  {
   "title": "Architectural Principles for Multi-Agent Systems Based on The Model Context Protocol",
@@ -1110,7 +1365,24 @@
   },
   "authors": [
    "Roshan Kumar Choudhary"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Increase Resources"
+   ]
+  },
+  "layers": [
+   "MS",
+   "SLS",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-11-24",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Computer Applications",
+   "publisher": "Foundation of Computer Science"
+  }
  },
  {
   "title": "BankMCP: Autonomous Model Context Protocol Financial Gateway & Verification Interface",
@@ -1167,7 +1439,25 @@
   },
   "authors": [
    "Monsinee Keeratikrainon"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "DATA",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-08-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "International Conference on Big Data Analytics and Practices (IBDAP)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "BEYOND FLAKY TEST DETECTION: USING THE MODEL CONTEXT PROTOCOL FOR INTELLIGENT TEST FAILURE DIAGNOSIS IN CI/CD",
@@ -1211,7 +1501,22 @@
    "Luis Miguel Vieira da Silva",
    "Aljosha K\u00f6cher",
    "Felix Gehlhoff"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2025-09-09",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE International Conference on Emerging Technologies and Factory Automation (ETFA)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Beyond Jenkins Logs: Benchmarking MCP-Enabled AI for Root-Cause Analysis and Remediation in Enterprise CI/CD",
@@ -1257,7 +1562,26 @@
    "Siva Prasad Nandi",
    "Milan Parikh",
    "Ram Hibane"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Authenticate Actors",
+    "Authorize Actors"
+   ],
+   "Integrability": [
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "DATA"
+  ],
+  "pub": {
+   "date": "2026-06-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE Cloud Summit",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Beyond Plain MCP: Do Decision Models and Code Mode Make Tool Use Cheaper and Faster?",
@@ -1348,7 +1672,32 @@
    "Gabriel Huecas",
    "Joaqu\u00edn Salvach\u00faa",
    "Andres Mu\u00f1oz-Arcentales"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Audit"
+   ],
+   "Integrability": [
+    "Use an Intermediary",
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "DATA",
+   "X_GOV",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-09-24",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Bridging LLMs and Financial APIs: An MCP-Based Architecture for Automated Stock Trading",
@@ -1390,7 +1739,35 @@
   },
   "authors": [
    "Vasundra Srinivasan"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors"
+   ],
+   "Performance": [
+    "Bound Execution Times"
+   ],
+   "Availability": [
+    "Exception Handling"
+   ],
+   "Integrability": [
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-03-12",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Bridging the Deterministic-Cognitive Gap: An MCP-Based Orchestration Framework for Transforming Enterprise System APIs into Agent-Ready Process Architectures",
@@ -1417,7 +1794,29 @@
   },
   "authors": [
    "Chetan Sasidhar Ravi and Rohit Reddy Patlolla"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Authenticate Actors",
+    "Authorize Actors"
+   ],
+   "Integrability": [
+    "Tailor Interface",
+    "Abstract Common Services"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2025-07-31",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Advanced Research in Science Communication and Technology",
+   "publisher": "Shivkrupa Publication's"
+  }
  },
  {
   "title": "Bridging The Gap: A Model Context Protocol (Mcp) Framework For Ai Agents In Media Supply Chains",
@@ -1446,7 +1845,22 @@
    "Suresh Kumar Palus",
    "Sai Kiran Padmam",
    "Bhavan Kumar B R"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2025-01-01",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Science Engineering and Technology",
+   "publisher": null
+  }
  },
  {
   "title": "Building Intelligent Workflows with the Model Context Protocol (MCP): Servers, Clients, and Extensible Tools",
@@ -1546,7 +1960,26 @@
   },
   "authors": [
    "Sai Chaitanya Kumar Paidi"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Maintain Multiple Copies of Data"
+   ],
+   "Integrability": [
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "DATA"
+  ],
+  "pub": {
+   "date": "2026-06-01",
+   "type": "conference-paper",
+   "src_type": null,
+   "src": null,
+   "publisher": null
+  }
  },
  {
   "title": "Context Matters: Evaluating MCP-Based Context-Aware AI \u2014 A Case Study of Email Communications in Nonprofit Organizations",
@@ -1588,7 +2021,25 @@
   },
   "authors": [
    "Yevhen Piotrovskyi"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Limit Access",
+    "Limit Exposure"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "DATA",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-08-10",
+   "type": "article",
+   "src_type": "journal",
+   "src": "American Impact Review",
+   "publisher": "Global Talent Foundation Inc"
+  }
  },
  {
   "title": "Cross-Layer Compilation of MCP Tool Permission Declarations and the Enforceability Gap",
@@ -1647,7 +2098,29 @@
    "Filippo Scaramuzza",
    "Simon Harrer",
    "Linus W. Dietz"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Audit"
+   ],
+   "Integrability": [
+    "Abstract Common Services"
+   ]
+  },
+  "layers": [
+   "DATA",
+   "X_GOV",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-01-13",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Deception at the Registry Layer: An Architecture for Detecting Autonomous AI Agents in Model Context Protocol Environments",
@@ -1705,7 +2178,24 @@
    "Aditya Pujara",
    "Xiaogang Zhu",
    "Hsiang-Ting Chen"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-05-27",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Deploying Model Context Protocol Servers in Serverless Environments",
@@ -1732,7 +2222,26 @@
   },
   "authors": [
    "Vamsidhara Reddy Doragacharla"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Increase Resources"
+   ],
+   "Integrability": [
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "MS",
+   "SLS"
+  ],
+  "pub": {
+   "date": "2026-02-10",
+   "type": "article",
+   "src_type": "journal",
+   "src": "Journal of International Crisis and Risk Communication Research",
+   "publisher": null
+  }
  },
  {
   "title": "Design and Evaluation of a Modular MCP-Based Architecture for Real-Time RAG-Enabled Fact-Checking Systems",
@@ -2033,7 +2542,29 @@
   "authors": [
    "Vineeth Sai Narajala",
    "Idan Habler"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Validate Input",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-02-18",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE International Conference on AI in Cybersecurity (ICAIC)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Entitlement-Aware Authorization for MCP-Based AI Search and Chat Systems",
@@ -2063,7 +2594,29 @@
    "Venkata Seetarama Raju Dantuluri",
    "Devendra Rajput",
    "Sanjay Bajaj"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Limit Exposure"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "DATA",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-04-21",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Establishing Guardrails for AI Tool Use: Formal Safety Constraints Using MCP Schemas",
@@ -2120,7 +2673,27 @@
   },
   "authors": [
    "Lohith Reddy Kalluru"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Validate Input",
+    "Verify Message Integrity"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-10-31",
+   "type": "article",
+   "src_type": "journal",
+   "src": "Journal of Computer Science and Technology Studies",
+   "publisher": "Al-Kindi Center for Research and Development"
+  }
  },
  {
   "title": "Event-Correlated MCP Agents for Asynchronous Enterprise Systems",
@@ -2149,7 +2722,28 @@
    "Siva Rama Krishna Varma Bayyavarapu",
    "Vishwanath Hiremath",
    "Vijayakumar Venganti"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Introduce Concurrency"
+   ],
+   "Integrability": [
+    "Use an Intermediary",
+    "Orchestrate"
+   ]
+  },
+  "layers": [
+   "BPM",
+   "MS",
+   "MSG"
+  ],
+  "pub": {
+   "date": "2026-07-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE International Conference on Information Reuse and Integration (IRI)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Extending AI Agent Capabilities with custom MCP Servers: A Novel Architecture for Dynamic Tool Integration and Orchestration",
@@ -2179,7 +2773,23 @@
    "Himanshi Sharma",
    "Nitin Phulwani",
    "Muskan Gyanani"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Tailor Interface",
+    "Orchestrate"
+   ]
+  },
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2025-12-15",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "International Conference on Information Management & Machine Intelligence (ICIMMI)",
+   "publisher": "Association for Computing Machinery"
+  }
  },
  {
   "title": "F3-Firewall: Deterministic Provenance-Aware Capability Enforcement and Executable Governance for Agentic Protocols (MCP and A2A) on Commodity CPUs",
@@ -2221,7 +2831,27 @@
   "authors": [
    "Sai Chaitanya Kumar Paidi",
    "Tiru Chillapalli"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Limit Exposure"
+   ],
+   "Integrability": [
+    "Discover",
+    "Use an Intermediary"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-08-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE International Conference on Smart Internet of Things (SmartIoT)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Finlet AI: An Evidence-Driven Multi-Agent Financial Intelligence Platform Using Model Context Protocol and Deterministic Risk Governance",
@@ -2292,7 +2922,27 @@
   },
   "authors": [
    "Bartolomeo Bogliolo"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Validate Input",
+    "Limit Exposure"
+   ],
+   "Integrability": [
+    "Tailor Interface",
+    "Abstract Common Services"
+   ]
+  },
+  "layers": [
+   "DATA"
+  ],
+  "pub": {
+   "date": "2026-08-22",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Gateway de Integra\u00e7\u00e3o .NET Orientado ao Protocolo MCP: aplica\u00e7\u00e3o no ERP Bling",
@@ -2319,7 +2969,26 @@
   "authors": [
    "Bruno Luis Lucarelo Lamonato",
    "Denis Bruno Vir\u00edssimo"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Maintain Multiple Copies of Data"
+   ],
+   "Integrability": [
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-01-01",
+   "type": "article",
+   "src_type": "journal",
+   "src": "Revista E&S",
+   "publisher": "Instituto Pecege"
+  }
  },
  {
   "title": "GatewayBench: Unified Capability and Security Evaluation Platform for MCP Gateways",
@@ -2350,7 +3019,30 @@
    "Zhaorun Chen",
    "Haoyu Li",
    "Bo Li"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Limit Access",
+    "Validate Input",
+    "Verify Message Integrity"
+   ],
+   "Integrability": [
+    "Discover",
+    "Use an Intermediary"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-10-16",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "GatewayDB-MCP: A Configuration-Driven Bridge from JDBC Databases to MCP Tool Endpoints in Enterprise API Gateways -Design, Implementation, and Evaluation",
@@ -2412,7 +3104,25 @@
    "Mythili Annamalai Sekar",
    "Naga Surya Pasupuleti",
    "Shiva Carimireddy"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Limit Access",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "DATA",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-04-21",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Governed Agentic Framework. MCP-Governed and LangGraph- Orchestrated Text-to-SQL.",
@@ -2494,6 +3204,17 @@
    "concerns": "-",
    "rtype": "ER",
    "domain": "cross"
+  },
+  "qa": {},
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-03-25",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
   }
  },
  {
@@ -2537,7 +3258,25 @@
   },
   "authors": [
    "Vamshi Krishna Madhavan"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Validate Input"
+   ],
+   "Safety": [
+    "Barrier"
+   ]
+  },
+  "layers": [
+   "DATA"
+  ],
+  "pub": {
+   "date": "2025-10-06",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "TechRxiv",
+   "publisher": null
+  }
  },
  {
   "title": "Hybrid Semantic Tool Discovery for Enterprise MCP Gateway: Architecture and Implementation",
@@ -2567,7 +3306,24 @@
    "Olympia Saha",
    "Amy Wang",
    "Srinivasan Manoharan"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Discover",
+    "Use an Intermediary"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-08-25",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "IDE-IPA-Railway: ALIVE Framework V2.0 MCP Server for Innovation-Driven Enterprise Assessment",
@@ -2624,7 +3380,27 @@
    "Ivan Omeltechenko",
    "Silvestro Vespoli",
    "Mario Vozza"
-  ]
+  ],
+  "qa": {
+   "Safety": [
+    "Barrier",
+    "Limit Consequences"
+   ],
+   "Integrability": [
+    "Abstract Common Services"
+   ]
+  },
+  "layers": [
+   "MS",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-11-01",
+   "type": "article",
+   "src_type": "journal",
+   "src": "Journal of Industrial Information Integration",
+   "publisher": "Elsevier BV"
+  }
  },
  {
   "title": "InfrastructureSentinel: Policy Enforced Guardrails for Secure MCP-driven Infrastructure Agents",
@@ -2737,7 +3513,18 @@
   },
   "authors": [
    "John Selvaraj Arulappan"
-  ]
+  ],
+  "qa": {},
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2025-10-06",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Science and Research (IJSR)",
+   "publisher": null
+  }
  },
  {
   "title": "Intent Leakage by Design: Governance Gaps in MCP, Tool Use, and A2A",
@@ -2880,7 +3667,18 @@
    "Andreas Menychtas",
    "Panayiotis D. Tsanakas",
    "Ilias G. Maglogiannis"
-  ]
+  ],
+  "qa": {},
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-02-21",
+   "type": "article",
+   "src_type": "journal",
+   "src": "Electronics",
+   "publisher": "Multidisciplinary Digital Publishing Institute"
+  }
  },
  {
   "title": "Leveraging the model context protocol architecture for data analytics in software distributed systems",
@@ -3109,7 +3907,25 @@
   "authors": [
    "Carson Rodrigues",
    "Oysturn Vas"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Tailor Interface",
+    "Abstract Common Services",
+    "Orchestrate"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-06-29",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "MCP-Based Agentic Workflow for Enterprise Maintenance Training",
@@ -3179,7 +3995,19 @@
   "authors": [
    "Anil Riza Bektas",
    "J\u00fcrgen Ro\u00dfmann"
-  ]
+  ],
+  "qa": {},
+  "layers": [
+   "BPM",
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-09-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE International Conference on Emerging Technologies and Factory Automation (ETFA)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "MCP-Driven RAG Architecture for Automated Alert Triage in Security Operations Centers",
@@ -3264,7 +4092,26 @@
   },
   "authors": [
    "HeeJoung Hwang"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Exposure"
+   ]
+  },
+  "layers": [
+   "MS",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2025-11-30",
+   "type": "article",
+   "src_type": "journal",
+   "src": "The Journal of Korean Institute of Information Technology",
+   "publisher": "Indonesian Institute of Information Technology"
+  }
  },
  {
   "title": "MCP-Gatekeeper: testbed, defense and reproducibility package for detecting tool poisoning and prompt injection on MCP-enabled IoT edge gateways",
@@ -3306,7 +4153,27 @@
   "authors": [
    "Aniket Tendulkar",
    "Kuldeep Marganache"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Limit Access",
+    "Validate Input",
+    "Verify Message Integrity",
+    "Audit",
+    "Nonrepudiation"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-10-01",
+   "type": "conference-paper",
+   "src_type": null,
+   "src": null,
+   "publisher": null
+  }
  },
  {
   "title": "MCP-HAF: PROTOCOL-DRIVEN HYBRID ANONYMIZATION FRAMEWORK FOR CONTEXT PROTECTION IN MEDICAL RAG SYSTEMS",
@@ -3436,7 +4303,30 @@
   },
   "authors": [
    "Venkata Sai Roshan Goli"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Separate Entities"
+   ],
+   "Performance": [
+    "Manage Work Requests"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-10-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "MCPEval: Automatic MCP-based Deep Evaluation for AI Agent Models",
@@ -3643,7 +4533,22 @@
   "authors": [
    "Aditya Ghosh",
    "Siddhartha Kumar Ghosh"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Audit"
+   ]
+  },
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-01-01",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Innovative Research in Engineering & Management",
+   "publisher": "Innovative Research Publication"
+  }
  },
  {
   "title": "Model Context Protocol (MCP) Server Ecosystem Index: 799 Cataloged Servers, Verification Status, and Direct Execution Schemas",
@@ -3731,7 +4636,32 @@
    "Bharadwaj Vulugunda",
    "Chaitanya Kulkarni",
    "Chandrashekhar Medicherla"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Audit"
+   ],
+   "Integrability": [
+    "Abstract Common Services"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "DATA",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2025-12-22",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "International Conference on Computer and Applications (ICCA)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Model Context Protocol como superf\u00edcie de ataque: riscos, controles e experimento reproduz\u00edvel em laborat\u00f3rio para agentes de IA",
@@ -3787,7 +4717,18 @@
   },
   "authors": [
    "Vallikranth Ayyagari"
-  ]
+  ],
+  "qa": {},
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2025-08-24",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Computational and Experimental Science and Engineering",
+   "publisher": "Iskender AKKURT"
+  }
  },
  {
   "title": "Model Context Protocol in Enterprise AI Systems: Architecture, Failure Modes, and Production Patterns",
@@ -3871,7 +4812,18 @@
   },
   "authors": [
    "Pankaj Agrawal"
-  ]
+  ],
+  "qa": {},
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2025-06-30",
+   "type": "article",
+   "src_type": "journal",
+   "src": "World Journal of Advanced Engineering Technology and Sciences",
+   "publisher": "GSC Online Press"
+  }
  },
  {
   "title": "Model Context Protocol: Enhancing LLM Performance for Observability and Analytics",
@@ -3985,7 +4937,18 @@
   "authors": [
    "Kalina Nikiforova-Ilieva",
    "Tsvetozar Stefanov Georgiev"
-  ]
+  ],
+  "qa": {},
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-09-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "International Scientific Conference on Computer Science (COMSCI)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Native MCP Server in Oracle Autonomous AI Database-Enabling High Performance Agentic AI Workloads",
@@ -4019,7 +4982,28 @@
    "Isan Sahoo",
    "Milan Parikh",
    "Rakesh Keshava"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors"
+   ],
+   "Performance": [
+    "Reduce Computational Overhead"
+   ]
+  },
+  "layers": [
+   "DATA",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-04-21",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Native Model Context Protocol (MCP) Server in an Embedded Database: Enabling AI Agent-Native Database Operations Without External Adapters",
@@ -4060,7 +5044,23 @@
   },
   "authors": [
    "Vishal Shah"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Tailor Interface",
+    "Orchestrate"
+   ]
+  },
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-01-01",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Artificial Intelligence and Machine Learning",
+   "publisher": "SvedbergOpen"
+  }
  },
  {
   "title": "Natural language querying of RDF-based process models through an MCP interaction using Codex and GraphDB tools",
@@ -4086,7 +5086,23 @@
   },
   "authors": [
    "Damaris Naomi Dolha"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Tailor Interface"
+   ]
+  },
+  "layers": [
+   "BPM",
+   "DATA"
+  ],
+  "pub": {
+   "date": "2026-11-05",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "CEUR Workshop Proceedings",
+   "publisher": "German Informatics Society"
+  }
  },
  {
   "title": "Natural User Interfaces in Telephony: Architectural Paradigms, Conversational AI, and Voice System Modernization An Analysis of Structural Evolution from Interactive Voice Response to Model Context Protocol Middleware",
@@ -4175,7 +5191,24 @@
    "Anand Eswaran",
    "Praveen Jayachandran",
    "Yogesh L. Simmhan"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Increase Resources",
+    "Introduce Concurrency"
+   ]
+  },
+  "layers": [
+   "SLS",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-07-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE International Conference on Web Services (ICWS)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Options, Not Clicks: Lattice Refinement for Consent-Driven MCP Authorization",
@@ -4479,7 +5512,24 @@
    "rtype": "VR",
    "domain": "cross"
   },
-  "authors": []
+  "authors": [],
+  "qa": {
+   "Security": [
+    "Limit Access",
+    "Limit Exposure"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-04-01",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Research Journal of Modernization in Engineering Technology and Science",
+   "publisher": null
+  }
  },
  {
   "title": "ProdPilot: A Layered Model Context Protocol System for Automated Production Readiness and Deployment of Vibe-Coded Projects",
@@ -4580,7 +5630,28 @@
   "authors": [
    "Dutao Zhang",
    "Liaotian"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Separate Entities"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "DATA",
+   "MS",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-06-04",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Query Tuning Framework Using the Model Context Protocol (MCP) Real-Time, Metadata-Aware SQL Anti-Pattern Detection in Developer IDE Workflows",
@@ -4620,7 +5691,24 @@
   },
   "authors": [
    "Srinivasa Rao Gunda"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Audit"
+   ]
+  },
+  "layers": [
+   "DATA",
+   "MS",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2026-08-13",
+   "type": "article",
+   "src_type": "journal",
+   "src": "\u5de5\u7a0b\u79d1\u5b66\u4e0e\u6280\u672f",
+   "publisher": null
+  }
  },
  {
   "title": "Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery",
@@ -4650,7 +5738,24 @@
    "Olympia Saha",
    "Suraj Arulmozhi",
    "Srinivasan Manoharan"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Discover",
+    "Use an Intermediary"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-12-03",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions",
@@ -4750,7 +5855,25 @@
   },
   "authors": [
    "Rajesh Ediga"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors"
+   ]
+  },
+  "layers": [
+   "MS",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-08-04",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Computer Information Systems and Industrial Management Applications",
+   "publisher": null
+  }
  },
  {
   "title": "Scaling LLM Agent Tool Access: The MCP Gateway",
@@ -4807,7 +5930,29 @@
    "Haipeng Dai",
    "Guihai Chen",
    "Shunmin Zhu"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Reduce Computational Overhead"
+   ],
+   "Integrability": [
+    "Tailor Interface",
+    "Discover",
+    "Use an Intermediary"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-11-14",
+   "type": "conference-paper",
+   "src_type": null,
+   "src": null,
+   "publisher": null
+  }
  },
  {
   "title": "Scaling Multi-MCP AI Agents Beyond Context Limits",
@@ -4848,7 +5993,28 @@
   },
   "authors": [
    "Rahul Jain"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-01-05",
+   "type": "article",
+   "src_type": "journal",
+   "src": "Journal of International Crisis and Risk Communication Research",
+   "publisher": null
+  }
  },
  {
   "title": "SecureMCP: A Policy-Enforced LLM Data Access Framework for AIoT Systems via Model Context Protocol",
@@ -4900,7 +6066,30 @@
    "rtype": "VR",
    "domain": "health"
   },
-  "authors": []
+  "authors": [],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Limit Exposure",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-03-22",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Research Journal of Modernization in Engineering Technology and Science",
+   "publisher": null
+  }
  },
  {
   "title": "Securing MCP-based Agent Workflows",
@@ -4933,7 +6122,25 @@
    "Teryl Taylor",
    "Ian Molloy",
    "Frederico Araujo"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Limit Access",
+    "Validate Input",
+    "Limit Exposure"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2025-10-13",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "Workshop on Practical Adoption Challenges of ML for Systems (PACMI)",
+   "publisher": "Association for Computing Machinery"
+  }
  },
  {
   "title": "Securing The Agentic Layer: A Defense-in-Depth Security Framework For MCP-Connected AI Coding Agents",
@@ -4978,7 +6185,27 @@
    "Herman Errico",
    "Jiquan Ngiam",
    "Shanita Sojan"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Limit Access",
+    "Validate Input",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV",
+   "X_IAM",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2025-11-25",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Security Threat Modeling for Emerging AI-Agent Protocols: A Comparative Analysis of MCP, A2A, Agora, and ANP",
@@ -5109,7 +6336,28 @@
   },
   "authors": [
    "Sandeep Kumar Anuguthala"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Audit",
+    "Detect Intrusion"
+   ],
+   "Integrability": [
+    "Discover",
+    "Use an Intermediary"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-05-09",
+   "type": "article",
+   "src_type": "journal",
+   "src": "Journal of Advances in Developmental Research",
+   "publisher": "International Research Publication and Journals"
+  }
  },
  {
   "title": "Shared Tools, Separate Keys: A Policy-Enforcing Gateway for Teams Using MCP Servers",
@@ -5166,7 +6414,27 @@
   },
   "authors": [
    "Ivo Brett"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Validate Input"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_IAM",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2025-04-28",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Spatio-Temporal Provenance Guard: Detecting Privilege Escalation Attacks That Exploit Spatio-Temporal Data Loss in Multi-Agent MCP Environments",
@@ -5322,7 +6590,30 @@
   },
   "authors": [
    "Ankur Kalohia"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Audit"
+   ],
+   "Integrability": [
+    "Discover",
+    "Use an Intermediary",
+    "Adhere to Standards"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-01-17",
+   "type": "article",
+   "src_type": "journal",
+   "src": "INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY",
+   "publisher": null
+  }
  },
  {
   "title": "The Illusion of Efficiency of the Model Context Protocol (MCP): Analysis of energy surcharges, carbon footprint, and infrastructural vulnerabilities of agentic LLM",
@@ -5363,7 +6654,29 @@
   },
   "authors": [
    "Satish Chandra Guruvelli"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-07-08",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Computational and Experimental Science and Engineering",
+   "publisher": "Iskender AKKURT"
+  }
  },
  {
   "title": "The Model Context Protocol for Interoperable AI in e-Commerce",
@@ -5404,7 +6717,25 @@
   },
   "authors": [
    "Padmanabhan Venkiteela"
-  ]
+  ],
+  "qa": {
+   "Integrability": [
+    "Tailor Interface",
+    "Adhere to Standards"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV"
+  ],
+  "pub": {
+   "date": "2025-05-31",
+   "type": "article",
+   "src_type": "journal",
+   "src": "Computer Fraud & Security",
+   "publisher": "Elsevier BV"
+  }
  },
  {
   "title": "The next generation of business intelligence: Large language models, model context protocol, and enterprise Bedrock",
@@ -5433,7 +6764,18 @@
    "Blerim Emruli",
    "Guido L. Geerts",
    "Daniel Edmund O'Leary"
-  ]
+  ],
+  "qa": {},
+  "layers": [
+   "DATA"
+  ],
+  "pub": {
+   "date": "2026-10-07",
+   "type": "article",
+   "src_type": "journal",
+   "src": "Journal of Information Technology Teaching Cases",
+   "publisher": "SAGE Publishing"
+  }
  },
  {
   "title": "The Rise of AI in Customer Service: A Study on the Integration of AI Agents, ChatGPT, Claude, ElevenLabs, and MCP Servers",
@@ -5474,7 +6816,26 @@
   },
   "authors": [
    "Nikhil Bharadwaj Ramashasthri"
-  ]
+  ],
+  "qa": {
+   "Performance": [
+    "Reduce Computational Overhead"
+   ],
+   "Integrability": [
+    "Tailor Interface",
+    "Abstract Common Services"
+   ]
+  },
+  "layers": [
+   "MS"
+  ],
+  "pub": {
+   "date": "2026-07-12",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Engineering Science and Information Technology",
+   "publisher": "Malikussaleh University"
+  }
  },
  {
   "title": "Tool Attention Is All You Need: Dynamic Tool Gating and Lazy Schema Loading for Eliminating the MCP/Tools Tax in Scalable Agentic Workflows",
@@ -5606,7 +6967,24 @@
   "authors": [
    "Heidrun M\u00fchle",
    "Andreas St\u00f6ckl"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Audit"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-07-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "International Conference on Electrical, Computer and Energy Technologies (ICECET)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "Trust Boundary Failures in AI Coding Agents: Empirical Analysis of MCP Configuration Attacks in Claude Code",
@@ -5668,7 +7046,28 @@
    "Jacky Keung",
    "Zhenyu Mao",
    "Xiaoxue Ma"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Validate Input"
+   ],
+   "Performance": []
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-06-08",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "UniMCP: A Framework for Standardizing Model Context Protocol Integration in University GenAI Systems",
@@ -5751,7 +7150,26 @@
   },
   "authors": [
    "Ziyi Xu"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Validate Input",
+    "Verify Message Integrity",
+    "Limit Exposure",
+    "Encrypt Data"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "DATA"
+  ],
+  "pub": {
+   "date": "2026-09-14",
+   "type": "article",
+   "src_type": "journal",
+   "src": "JUCS - Journal of Universal Computer Science",
+   "publisher": "Verlag der Technischen Universit\u00e4t Graz"
+  }
  },
  {
   "title": "Vulnerability Surface Analysis of the Model Context Protocol in Agentic Middleware: A 60-Day CVE Dissection with Neuromorphic Detection Frameworks and Distributed Tool Integrity Verification",
@@ -5825,7 +7243,28 @@
   },
   "authors": [
    "Adedamola Abiodun Solanke"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Validate Input"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-10-08",
+   "type": "article",
+   "src_type": "journal",
+   "src": "World Journal of Advanced Engineering Technology and Sciences",
+   "publisher": "GSC Online Press"
+  }
  },
  {
   "title": "Zero Trust Security Framework for Mcp-Based Agentic Ai Systems",
@@ -5857,7 +7296,28 @@
    "Rajesh Purushothaman",
    "Krishna Suman Dara",
    "Raghuram Malpe Pai"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Validate Input"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-10-01",
+   "type": "conference-paper",
+   "src_type": null,
+   "src": null,
+   "publisher": null
+  }
  },
  {
   "title": "Zero-Trust Authorization and Discovery for Enterprise MCP",
@@ -5887,7 +7347,30 @@
    "Huan Li",
    "Yuwei Wang",
    "Srinivasan Manoharan"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors"
+   ],
+   "Integrability": [
+    "Discover",
+    "Use an Intermediary"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_IAM",
+   "X_OPS"
+  ],
+  "pub": {
+   "date": "2026-09-18",
+   "type": "preprint",
+   "src_type": "repository",
+   "src": "arXiv",
+   "publisher": "arXiv"
+  }
  },
  {
   "title": "Zero-Trust Governance for Multi-Tenant Model Context Protocol Gateways",
@@ -5928,7 +7411,25 @@
   },
   "authors": [
    "Sunil Kota"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2025-12-10",
+   "type": "article",
+   "src_type": "journal",
+   "src": "International Journal of Innovative Research in Engineering & Multidisciplinary Physical Sciences",
+   "publisher": null
+  }
  },
  {
   "title": "Zorba Health: Consent-Aware Voice Healthcare AI with FHIR-Grounded RAG and an MCP Tool Gateway",
@@ -5958,7 +7459,29 @@
    "Ravi Teja Reddy Mandala",
    "Bhavya Lahari Bommireddy",
    "Prasanthi Sreekumari"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Limit Exposure"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "MS",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-10-01",
+   "type": "conference-paper",
+   "src_type": null,
+   "src": null,
+   "publisher": null
+  }
  },
  {
   "title": "ZT-MCP: A Zero-Trust Security Architecture for MCP-Connected AI Agents",
@@ -5985,7 +7508,28 @@
   },
   "authors": [
    "Saroj Mishra"
-  ]
+  ],
+  "qa": {
+   "Security": [
+    "Identify Actors",
+    "Authenticate Actors",
+    "Authorize Actors",
+    "Limit Access",
+    "Validate Input"
+   ]
+  },
+  "layers": [
+   "APIGW",
+   "X_GOV",
+   "X_IAM"
+  ],
+  "pub": {
+   "date": "2026-09-01",
+   "type": "conference-paper",
+   "src_type": "conference",
+   "src": "IEEE International Conference on Omni-layer Intelligent Systems (COINS)",
+   "publisher": "Institute of Electrical and Electronics Engineers"
+  }
  },
  {
   "title": "\u2018Agentic RAG Systems for Real-Time Financial Decision Making: A Multi-Agent Framework with Model Context Protocol Integration\u2019",
