@@ -10,6 +10,13 @@ list records exactly what the assistant was given.
 | `Model Context Protocol - Landscape_Security Threats_and Future Researc.pdf` | X. Hou, Y. Zhao, S. Wang, H. Wang, *Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions*, ACM TOSEM 35(10):302, 2026. doi:10.1145/3796519 |
 | `techrxiv.174495492.22752319_v1.pdf` | P. P. Ray, *A Survey on Model Context Protocol: Architecture, State-of-the-art, Challenges and Future Directions*, TechRxiv, 2025. doi:10.36227/techrxiv.174495492.22752319/v1 |
 
+Later uploads:
+
+| Uploaded file | Prompt | What it is |
+|---|---|---|
+| `image.png` | 005 | Example filtering-process figure used as the model for Figure 1 |
+| `Software Architecture in Practice, 4th Edition.pdf` | 008 | L. Bass, P. Clements, R. Kazman, *Software Architecture in Practice*, 4th ed., Addison-Wesley, 2021 (quality attributes and tactics) |
+
 Methodological model chosen in prompt 002: E. Neumann, E. Guerra, K. Farias,
 *Analyzing the Adoption of LLMs to Support Software Architecture: A Systematic Mapping Study*.
 
