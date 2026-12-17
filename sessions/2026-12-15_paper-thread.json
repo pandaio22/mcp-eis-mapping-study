@@ -2,7 +2,7 @@
   "export": {
     "source": "Claude project 'SASI', thread 'Shape MCP enterprise integration paper'",
     "thread_id": "cmsg_01SCsueTRfbGAL8uTEpskGck2G2WSLuF4gH6Ntp8PnHqAU",
-    "exported_at": "2026-12-17T01:07:13Z",
+    "exported_at": "2026-12-17T01:10:27Z",
     "note": "Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md."
   },
   "messages": [
@@ -352,6 +352,20 @@
       "author": "Claude",
       "role": "assistant",
       "body": "I removed the layered reference-view figure and added a chronology figure to the Discussion. The paper builds cleanly at **8 pages**.\n\n**What changed**\n- **Old Figure 2 is gone.** Its prose is kept as §5.2, now called \"An architectural reading of the results\", with no reference to a figure. Contribution (iv) and the last sentence of the abstract no longer mention a \"layered reference view\".\n- **New §5.1 \"Publication trends\"** comes with a full-width Figure 2. It has two panels of quarterly stacked bars from 2025 Q1 to 2026 Q4: (a) by publication type and (b) by venue.\n  - **Volume:** only 7 studies appeared in the first three quarters of 2025. There were 10 in 2025 Q4 and 65 in 2026, peaking at 22 in 2026 Q3. Q4 2026 only runs to 16 December.\n  - **By type:** 34 journal articles (41%), 30 conference papers (37%) and 18 preprints (22%).\n  - **By venue:** IEEE 21, arXiv/TechRxiv 18, ACM 2, and Elsevier/MDPI/SAGE/CEUR/JUCS 6 together. The remaining 35 (43%) are spread over other publishers. The text argues there is no established venue for this topic yet.\n- The abstract has one new sentence on the 2026 growth.\n\nOne thing to check: five studies have no venue in OpenAlex (C085, C184, C270, C327, C331), so they are counted under \"Other\". The text says so.\n\nTo update Overleaf, upload the zip, which now includes `figures/chrono.pdf`."
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckJs7p2R4KQqbZnwzMbXyCPs",
+      "created_at": "2026-12-17T01:10:11Z",
+      "author": "Rodolfo",
+      "role": "user",
+      "body": "add a threat to validity: more repositories could be included in the search such as ACM Digital Library, IEEE XPlore, SpringerLink, ScienceDirect and Google Scholar"
+    },
+    {
+      "id": "cmsg_01SCsueTRfbGAL8uTEpskGckDrEUTAG4F4Siq6dfF2Ug3n",
+      "created_at": "2026-12-17T01:10:27Z",
+      "author": "Claude",
+      "role": "assistant",
+      "body": "I added the threat under *Selection* in Threats to Validity, and the paper still builds at 8 pages. The new text says the search used three open bibliographic APIs and did not query the ACM Digital Library, IEEE Xplore, SpringerLink, ScienceDirect or Google Scholar directly. It also notes that OpenAlex indexes most of what those sources hold, but their own search engines could return studies our queries missed, and that searching them would make the search stronger. The zip is updated too."
     }
   ]
 }

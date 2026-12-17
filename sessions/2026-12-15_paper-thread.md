@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T01:07:13Z
+Exported: 2026-12-17T01:10:27Z
 
 ---
 
@@ -545,5 +545,17 @@ I removed the layered reference-view figure and added a chronology figure to the
 One thing to check: five studies have no venue in OpenAlex (C085, C184, C270, C327, C331), so they are counted under "Other". The text says so.
 
 To update Overleaf, upload the zip, which now includes `figures/chrono.pdf`.
+
+---
+
+### **Rodolfo** · 2026-12-17T01:10:11Z
+
+add a threat to validity: more repositories could be included in the search such as ACM Digital Library, IEEE XPlore, SpringerLink, ScienceDirect and Google Scholar
+
+---
+
+### **Claude** · 2026-12-17T01:10:27Z
+
+I added the threat under *Selection* in Threats to Validity, and the paper still builds at 8 pages. The new text says the search used three open bibliographic APIs and did not query the ACM Digital Library, IEEE Xplore, SpringerLink, ScienceDirect or Google Scholar directly. It also notes that OpenAlex indexes most of what those sources hold, but their own search engines could return studies our queries missed, and that searching them would make the search stronger. The zip is updated too.
 
 ---
