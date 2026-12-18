@@ -22,6 +22,7 @@ Each prompt links to its verbatim file; each row lists the commits it produced.
 | 015 | 2026-12-17 01:13 | [Replace Acknowledgments with Provenance and AI use](prompts/015-provenance-ai-use.md) | Acknowledgments removed; Provenance and AI use section (model, repo link, benefits, improvements) | `d7e6da8` |
 | manual | 2026-12-17 01:28 | Author's local edits (repo thread) | Affiliation set to SASI / Advanced Studies Diploma, IST, ULisboa; "16 December 2026" → "December 2026" (2 places) | `c20e5f5` |
 | 016 | 2026-12-17 01:28 | (relayed manual edits) | Paper thread rebuilt PDF with the manual edits; one more date harmonised in Publication trends | `6bbc1fb` |
+| 017 | 2026-12-18 16:43 | [CSV mapping studies to RQ1/RQ2](prompts/017-mapping-csv.md) | `data/study_mapping_rq1_rq2.csv` + `scripts/mapping_csv.py`; paper unchanged | `7878836` |
 
 ## Open items from the first draft
 

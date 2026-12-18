@@ -7,7 +7,7 @@ SRC="${1:-/mnt/project-files/sms}"
 cp "$SRC/paper/main.tex" "$SRC/paper/core.bib" "$SRC/paper/primary.bib" paper/
 [ -f "$SRC/paper/main.pdf" ] && cp "$SRC/paper/main.pdf" paper/
 mkdir -p paper/figures && cp -r "$SRC/paper/figures/." paper/figures/
-cp "$SRC/screening.csv" "$SRC/extraction.csv" data/
+cp "$SRC"/*.csv data/
 mkdir -p data/raw && cp -r "$SRC/raw/." data/raw/
 [ -d "$SRC/scripts" ] && mkdir -p scripts && cp -r "$SRC/scripts/." scripts/
 git status --short

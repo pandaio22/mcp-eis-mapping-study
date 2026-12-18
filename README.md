@@ -46,8 +46,9 @@ gaps G1 synchronous bias, G2 mission-critical environments) · 6. Threats to val
 | `data/raw/` | Search results as retrieved: `arxiv_mcp.xml` (arXiv API), `records.json` (1,783 merged records), `candidates.json`, `screen_pool.json` (334-record pool, with publication metadata) |
 | `data/screening.csv` | Include/exclude decision and criterion (IC/EC) for each pool record |
 | `data/extraction.csv` | Classification of the 82 studies. Used by the paper: `deployment` (RQ1 reference pattern), `patterns` (server-design patterns), `quality_attributes`, `tactics` (RQ2). Columns from earlier RQs that were removed (`backend_EIS`, `infra_EIS`, `concerns`, `research_type`) are kept for traceability |
-| `scripts/` | What the assistant ran: `search.py`, `search2.py` (API queries), `filter.py`, `screen.py`, `authors.py`, `classify.py`, `qa_tactics.py` (RQ2 re-coding), `tables.py` (Results tables), `pubmeta.py`, `chrono.py` (Figure 2), `bib_fig.py` (bibliography), `rq2_layers.py`, `bubble2.py` (removed RQ2) |
-| `prompts/` | Each author prompt, verbatim, numbered 001–015 (manual edits logged in CHANGELOG), with date and outcome |
+| `data/study_mapping_rq1_rq2.csv` | One row per study: paper reference number, RQ1 reference pattern and additional patterns, RQ2 quality attributes and tactics (rev 017) |
+| `scripts/` | What the assistant ran: `search.py`, `search2.py` (API queries), `filter.py`, `screen.py`, `authors.py`, `classify.py`, `qa_tactics.py` (RQ2 re-coding), `tables.py` (Results tables), `pubmeta.py`, `chrono.py` (Figure 2), `bib_fig.py` (bibliography), `mapping_csv.py` (RQ1/RQ2 mapping CSV), `rq2_layers.py`, `bubble2.py` (removed RQ2) |
+| `prompts/` | Each author prompt, verbatim, numbered 001–017 (manual edits logged in CHANGELOG), with date and outcome |
 | `sessions/` | Full conversation exports (`.json` verbatim, `.md` rendered) |
 | `sources/` | Reference material supplied by the author (listed, PDFs not committed) |
 | `CHANGELOG.md` | Prompt → commit log: the reconstruction index, open items, known gaps |
@@ -65,6 +66,7 @@ gaps G1 synchronous bias, G2 mission-critical environments) · 6. Threats to val
 | 010–012 | RQ4 (research type) removed; RQ2 (EIS components) re-grounded, then removed; old RQ3 becomes RQ2 |
 | 013–015 | Chronology figure; extra threat to validity (databases not searched); Provenance and AI use section |
 | manual, 016 | Author's affiliation and date edits; PDF rebuilt |
+| 017 | CSV mapping each study to its RQ1 and RQ2 categories |
 
 Details per revision in `CHANGELOG.md`.
 
