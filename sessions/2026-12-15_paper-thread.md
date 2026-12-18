@@ -2,7 +2,7 @@
 
 _Verbatim export of the thread. Entries with kind=status/activity are progress events the assistant posted, not prose. Uploaded PDFs are listed by name only; see sources/README.md._
 
-Exported: 2026-12-17T01:32:00Z
+Exported: 2026-12-18T16:50:00Z
 
 ---
 
@@ -597,5 +597,26 @@ One thing to fix before you submit: the repository is private, so reviewers can'
 ### **Claude** · 2026-12-17T01:28:38Z
 
 Your two Overleaf edits, the new institution line and "December 2026", are now in my copy of the paper, so later revisions won't overwrite them. The PDF and zip are rebuilt and the paper is still 8 pages. To match, I also changed one more date: the Publication trends text now says "the search was run in December 2026" instead of "on 16 December".
+
+---
+
+### **Rodolfo** · 2026-12-18T16:43:42Z
+
+create a csv with the mapping of the papers to their respective RQ1 and RQ2 categories
+
+---
+
+### **Claude** · 2026-12-18T16:44:13Z
+
+I've made a CSV that maps all 82 primary studies to their RQ1 and RQ2 categories. Its counts match the two tables in the paper exactly: Gateway hub 41, Team remote service 28, Local stdio 4, Edge/serverless 4 and Not stated 5; Security 49, Integrability 32 and Performance 17.
+
+The columns are:
+- `ref_no` (the study's number in the paper's reference list), `study_id`, `title`, `year` and `venue`.
+- `rq1_reference_pattern`: exactly one per study.
+- `rq1_additional_patterns`: can hold several.
+- `rq2_quality_attributes` and `rq2_tactics`: tactics are grouped by quality attribute.
+- `doi` and `url`.
+
+`ref_no` is empty for 23 studies because the paper doesn't cite them, so they aren't in the reference list. They are still classified. The script that generates the CSV is saved as `scripts/mapping_csv.py`.
 
 ---
